@@ -17,7 +17,7 @@ feature_v2:
 subfeature_v2:
   - id: cbcf4d90-26be-46e2-b16a-aebc529dc41e
     internal-label: Analytics integration
-source-git-commit: 9c678f353d367115bc188da80f07e018c44e2612
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '889'
 ht-degree: 3%
@@ -50,7 +50,7 @@ Adobe Analytics 1.4 API가 [수명이 종료됨](https://developer.adobe.com/ana
 1. [Adobe Analytics 2.0 변경 내용이 포함된 빌드로 Campaign 환경을 업그레이드](../../production/using/build-upgrade.md)합니다. [!UICONTROL Help > About...]에서 실행 중인 빌드를 확인할 수 있습니다([Campaign 버전을 확인하는 방법](../../platform/using/launching-adobe-campaign.md#getting-your-campaign-version) 참조).
 1. 다음 단계가 인스턴스에 따라 다르므로 위의 사용 사례 중 인스턴스에 적용되는 사례를 검토하십시오.
 1. 리마케팅 흐름을 사용하는 경우 [!UICONTROL webAnalyticsFindConverted] 워크플로우에는 Adobe Analytics 2.0과 데이터를 교환하기 위한 전용 SFTP 채널이 필요합니다. 이를 다음과 같이 설정합니다. 그렇지 않으면 다음 단계로 건너뜁니다.
-   1. 다른 외부 SFTP 통합에 적용해야 하는 것과 동일한 [SFTP 서버 모범 사례](../../platform/using/sftp-server-usage.md)를 따라 키 기반 인증을 사용하여 인스턴스에 SFTP 서버를 구축합니다. Adobe은 시작하는 데 도움이 되는 [샘플 SFTP 설정 스크립트](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"}를 제공합니다.
+   1. 다른 외부 SFTP 통합에 적용해야 하는 것과 동일한 [SFTP 서버 모범 사례](../../platform/using/import-and-export-data.md)를 따라 키 기반 인증을 사용하여 인스턴스에 SFTP 서버를 구축합니다. Adobe은 시작하는 데 도움이 되는 [샘플 SFTP 설정 스크립트](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"}를 제공합니다.
    1. 새 빌드와 함께 제공된 스크립트를 실행하여 Adobe Analytics에서 해당 서버의 연결 세부 사항을 등록합니다.
 
       ```
@@ -64,8 +64,8 @@ Adobe Analytics 1.4 API가 [수명이 종료됨](https://developer.adobe.com/ana
       ```
 
    1. 리마케팅 내보내기는 고정된 Adobe IP 범위 집합에서만 시작되므로 SFTP 서버의 Adobe Analytics 허용 목록:
-      * [현재 Adobe Analytics 데이터 수집 IP 주소를 검색하고](https://experienceleague.adobe.com/ko/docs/core-services/interface/data-collection/ip-addresses){target="_blank"} SFTP 서버의 허용 목록에 추가하십시오. FTP 기반 Analytics 내보내기(데이터 피드 포함)는 런던, 오레곤 및 싱가포르 지역의 IPv4 주소에서만 시작됩니다.
-      * [Adobe Analytics 공개 키를 검색](https://experienceleague.adobe.com/ko/docs/experience-cloud-kcs/kbarticles/ka-18141){target="_blank"}하고 SFTP 서버의 `authorized_keys` 파일에 추가하여 Analytics에서 인증할 수 있도록 합니다.
+      * [현재 Adobe Analytics 데이터 수집 IP 주소를 검색하고](https://experienceleague.adobe.com/en/docs/core-services/interface/data-collection/ip-addresses){target="_blank"} SFTP 서버의 허용 목록에 추가하십시오. FTP 기반 Analytics 내보내기(데이터 피드 포함)는 런던, 오레곤 및 싱가포르 지역의 IPv4 주소에서만 시작됩니다.
+      * [Adobe Analytics 공개 키를 검색](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-18141){target="_blank"}하고 SFTP 서버의 `authorized_keys` 파일에 추가하여 Analytics에서 인증할 수 있도록 합니다.
 1. Campaign 탐색기 트리의 **[!UICONTROL Administration]> [!UICONTROL Platform] >[!UICONTROL Options]**&#x200B;에서 [!UICONTROL xtkOption]에 옵션의 `longvalue`을(를) `1`(으)로 만들거나 설정하여 인스턴스에서 `FEATUREFLAG_USE_ANALYTICS_20_API` 기능 플래그를 사용하도록 설정합니다. 위의 사용 사례가 사용자에게 적용되는 것과 상관없이 이 단계는 필수입니다.
 1. 기존 연결을 종료하기 전에 인스턴스에 적용되는 각 사용 사례를 연습하여 마이그레이션을 확인합니다(테스트 캠페인을 보내고, 지표가 Analytics에 도착하는지 확인하고, 해당되는 경우 리마케팅 데이터를 확인).
 
@@ -94,7 +94,7 @@ Analytics 2.0에서는 새로운 분류 처리가 도입되었기 때문에 외�
 
 1. **[!UICONTROL Save]**&#x200B;을(를) 클릭합니다.
 
-이 분류 세트는 다음 단계에서 외부 계정을 구성할 때 Campaign에서 자동으로 검색됩니다. 분류 세트에 대한 자세한 내용은 [Adobe Analytics 설명서](https://experienceleague.adobe.com/ko/docs/analytics/components/classifications/sets/create-set){target="_blank"}를 참조하세요.
+이 분류 세트는 다음 단계에서 외부 계정을 구성할 때 Campaign에서 자동으로 검색됩니다. 분류 세트에 대한 자세한 내용은 [Adobe Analytics 설명서](https://experienceleague.adobe.com/en/docs/analytics/components/classifications/sets/create-set){target="_blank"}를 참조하세요.
 
 ## 도움이 필요하십니까? {#need-help}
 

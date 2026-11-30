@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: b465480b35e0fa38bee7a1760a05f984b46e9366
 workflow-type: tm+mt
-source-wordcount: '1321'
-ht-degree: 3%
+source-wordcount: '1335'
+ht-degree: 2%
 ---
 # 환경 복제{#duplicating-environments}
 
@@ -121,7 +121,7 @@ pg_dump mydatabase > mydatabase.sql
 >
 >패키지 내보내기에서 내보낼 라인 수는 1000라인입니다. 옵션 또는 외부 계정 수가 1000개를 초과하는 경우 여러 번 내보내기를 수행해야 합니다.
 > 
->자세한 정보는 [이 섹션](../../platform/using/working-with-data-packages.md#exporting-packages)을 참조하십시오.
+>자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"}(Campaign v8 설명서)을 참조하세요.
 
 >[!NOTE]
 >
