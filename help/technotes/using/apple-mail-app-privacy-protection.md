@@ -41,9 +41,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '2181'
+source-wordcount: '2191'
 ht-degree: 1%
 ---
 # Apple 메일 앱의 메일 개인 정보 보호
@@ -360,7 +360,7 @@ Adobe Campaign 데이터에서 인사이트를 수집하려면 기본 제공 보
 
 * 이 데이터는 제한된 기간 동안 Adobe Campaign에 의해 유지됩니다. 보존 기간은 인스턴스의 구성에 따라 다릅니다.
 
-  인스턴스의 설정을 확인합니다. [자세히 보기](../../platform/using/privacy-management.md#data-retention)
+  인스턴스의 설정을 확인합니다. [자세히 보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/privacy/security#consent){target="_blank"}
 
 * Apple의 최근 변경 사항 외에도 추적 데이터를 사용하여 고객의 참여를 유도하는 데 큰 가치를 추가할 수 있습니다.
 * Apple은 기본 메일 앱과 메일 개인 정보 보호 기능을 추가로 변경할 수 있습니다.
@@ -369,11 +369,11 @@ Adobe Campaign 데이터에서 인사이트를 수집하려면 기본 제공 보
 
 #### 추적 데이터를 보존하려면 어떻게 해야 합니까?
 
-추적 데이터를 유지하려면 Adobe Campaign에서 정보 시스템으로 내보내야 합니다. [자세히 알아보기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}(Campaign v8 설명서).
+추적 데이터를 유지하려면 Adobe Campaign에서 정보 시스템으로 내보내야 합니다. [자세히 알아보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}(Campaign v8 설명서).
 
 >[!IMPORTANT]
 >
->다음 예제에서는 기본 프로필 스키마인 기본 `nms:Recipient` 스키마에 중점을 둡니다. 사용자 지정 프로필에 첨부된 추가 사용자 지정 대상 매핑을 사용하는 경우 이 내보내기 전략을 모든 사용자 지정 로그 표로 확장하는 것이 좋습니다. [자세히 알아보기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"}(Campaign v8 설명서).
+>다음 예제에서는 기본 프로필 스키마인 기본 `nms:Recipient` 스키마에 중점을 둡니다. 사용자 지정 프로필에 첨부된 추가 사용자 지정 대상 매핑을 사용하는 경우 이 내보내기 전략을 모든 사용자 지정 로그 표로 확장하는 것이 좋습니다. [자세히 알아보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"}(Campaign v8 설명서).
 
 ##### 원칙
 
