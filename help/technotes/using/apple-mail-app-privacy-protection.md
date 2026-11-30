@@ -41,9 +41,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '2181'
+source-wordcount: '2191'
 ht-degree: 1%
 ---
 # Apple 메일 앱의 메일 개인 정보 보호
@@ -95,7 +95,7 @@ Adobe Campaign 데이터에서 인사이트를 수집하려면 기본 제공 보
 
 * **[!UICONTROL Operating Systems]** 보고서
 
-  운영 체제 및 버전당 방문자 수를 파악하려면 이 보고서를 사용합니다. [자세히 알아보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"}(Campaign v8 설명서).
+  운영 체제 및 버전당 방문자 수를 파악하려면 이 보고서를 사용합니다. [자세히 알아보기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"}(Campaign v8 설명서).
 
   총 방문자 수와 관련하여 운영 체제당 방문자 수 분류를 볼 수 있습니다.
 
@@ -107,7 +107,7 @@ Adobe Campaign 데이터에서 인사이트를 수집하려면 기본 제공 보
 
 * **[!UICONTROL Breakdown of opens]** 보고서
 
-  운영 체제당 이메일 열람수 비율을 식별하려면 이 보고서를 사용합니다. [자세히 알아보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"}(Campaign v8 설명서).
+  운영 체제당 이메일 열람수 비율을 식별하려면 이 보고서를 사용합니다. [자세히 알아보기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"}(Campaign v8 설명서).
 
   ![](../../reporting/using/assets/dlv_useragent_report.png)
 
@@ -127,7 +127,7 @@ Adobe Campaign 데이터에서 인사이트를 수집하려면 기본 제공 보
 
   ![](assets/identify-email-open-tracking-2.png)
 
-* 사전 정의된 필터를 사용할 수 있습니다. [Campaign v8 설명서](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html?lang=ko){target="_blank"}를 참조하세요.
+* 사전 정의된 필터를 사용할 수 있습니다. [Campaign v8 설명서](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html){target="_blank"}를 참조하세요.
 
   ![](assets/identify-email-open-tracking-3.png)
 
@@ -172,7 +172,7 @@ Adobe Campaign 데이터에서 인사이트를 수집하려면 기본 제공 보
 >
 >비프로덕션 환경에서 이 패키지를 테스트하고 확인하는 것이 좋습니다.
 
-[샘플 패키지](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)를 다운로드하고 설치하십시오. [자세히 알아보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"}(Campaign v8 설명서).
+[샘플 패키지](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)를 다운로드하고 설치하십시오. [자세히 알아보기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"}(Campaign v8 설명서).
 
 패키지를 설치한 후에는 인스턴스에 기본 제공 기술 워크플로우가 포함된 폴더에서 워크플로우에 액세스할 수 있습니다.
 
@@ -360,7 +360,7 @@ Adobe Campaign 데이터에서 인사이트를 수집하려면 기본 제공 보
 
 * 이 데이터는 제한된 기간 동안 Adobe Campaign에 의해 유지됩니다. 보존 기간은 인스턴스의 구성에 따라 다릅니다.
 
-  인스턴스의 설정을 확인합니다. [자세히 보기](../../platform/using/privacy-management.md#data-retention)
+  인스턴스의 설정을 확인합니다. [자세히 보기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#consent){target="_blank"}
 
 * Apple의 최근 변경 사항 외에도 추적 데이터를 사용하여 고객의 참여를 유도하는 데 큰 가치를 추가할 수 있습니다.
 * Apple은 기본 메일 앱과 메일 개인 정보 보호 기능을 추가로 변경할 수 있습니다.
