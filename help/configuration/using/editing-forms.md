@@ -48,4 +48,4 @@ ht-degree: 4%
 ## Campaign v8 설명서의 입력 양식 {#v8-documentation}
 
 * [양식 편집](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}(Campaign v8 설명서): 양식 유형, 이미지, 단순 또는 다중 페이지 양식 만들기, 팩터리 양식 수정 및 양식 유효성 검사
-* [입력 양식](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"}(Campaign v8 설명서): 입력 양식의 구조, 서식, 컨테이너 및 컨트롤.
+* [입력 양식](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"}(Campaign v8 설명서): 입력 양식의 구조, 서식, 컨테이너 및 컨트롤.

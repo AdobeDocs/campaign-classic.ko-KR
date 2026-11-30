@@ -129,7 +129,7 @@ Campaign Classic 기능을 제거/교체하기 위해 다음 규칙이 적용됩
   <tr>
   <td>OAuth 인증(OAuth 및 JWT)<br></td>
   <td><p> OAuth 인증 설정을 기반으로 파이프라인에 액세스하는 트리거 통합 인증을 변경하고 Adobe I/O로 이동했습니다. Campaign 20.3 릴리스부터는 더 이상 이 인증 모드를 사용하지 않습니다.<p>
-  <p>트리거 통합을 사용하는 경우 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">구현을 이 페이지에서</a>하는 방법을 알아보세요(Campaign v8 설명서).</p> 
+  <p>트리거 통합을 사용하는 경우 <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">구현을 이 페이지에서</a>하는 방법을 알아보세요(Campaign v8 설명서).</p> 
   <p>OAuth 인증 감가상각에 대한 자세한 내용은 이 <a href="https://github.com/AdobeDocs/analytics-1.4-apis/blob/master/docs/APIEOL.md">페이지</a>를 참조하십시오</p> 
   <!--p><em>Target removal date: October 20, 2021. Hosted environments benefit from an extension until May 25, 2022. </em></p-->
   </td>

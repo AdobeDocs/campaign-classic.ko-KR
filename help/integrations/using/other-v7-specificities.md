@@ -44,11 +44,11 @@ ht-degree: 1%
 ---
 # 기타 v7 통합 특성 {#other-v7-specificities}
 
-다음 통합은 Campaign v7 및 v8에서 일반적으로 사용됩니다. 이러한 문서는 [Campaign v8 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/integration){target="_blank"}에 설명되어 있습니다. 이 페이지에서는 온-프레미스 및 하이브리드 배포에 대해서만 적용되는 사항을 설명합니다.
+다음 통합은 Campaign v7 및 v8에서 일반적으로 사용됩니다. 이러한 문서는 [Campaign v8 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/integration){target="_blank"}에 설명되어 있습니다. 이 페이지에서는 온-프레미스 및 하이브리드 배포에 대해서만 적용되는 사항을 설명합니다.
 
 ## Experience Cloud 트리거 {#triggers}
 
-이 기능을 사용하는 방법에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers){target="_blank"}를 참조하세요.
+이 기능을 사용하는 방법에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/ac-triggers){target="_blank"}를 참조하세요.
 
 온-프레미스 및 하이브리드 배포에 대한 특성은 다음과 같습니다.
 
@@ -69,7 +69,7 @@ ht-degree: 1%
 
 ## Adobe Experience Manager {#aem}
 
-이 기능을 사용하는 방법에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-aem){target="_blank"}를 참조하세요.
+이 기능을 사용하는 방법에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/ac-aem){target="_blank"}를 참조하세요.
 
 온-프레미스 및 하이브리드 배포에 대한 특성은 다음과 같습니다.
 
@@ -93,17 +93,17 @@ Adobe Experience Cloud에서 공유한 Assets을 다음과 같이 이메일 및 
 
 1. 편집 창에서 이미지를 추가할 옵션을 선택합니다.
 
-   * [표준 편집 모드](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/defining-the-email-content.html#adding-images){target="_blank"}를 사용하는 경우 **[!UICONTROL Image]** > **[!UICONTROL Select a shared asset]**&#x200B;을(를) 선택하십시오.
+   * [표준 편집 모드](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/defining-the-email-content.html?lang=ko#adding-images){target="_blank"}를 사용하는 경우 **[!UICONTROL Image]** > **[!UICONTROL Select a shared asset]**&#x200B;을(를) 선택하십시오.
 
      ![](assets/dam_insert_image_standard.png)
 
-   * [고급 편집 모드](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"}(Campaign v8 설명서)(DCE)를 사용하는 경우 이미지 블록으로 이동한 다음 상황별 메뉴를 통해 **[!UICONTROL Select a shared asset]**&#x200B;을(를) 선택합니다.
+   * [고급 편집 모드](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"}(Campaign v8 설명서)(DCE)를 사용하는 경우 이미지 블록으로 이동한 다음 상황별 메뉴를 통해 **[!UICONTROL Select a shared asset]**&#x200B;을(를) 선택합니다.
 
      ![](assets/dam_insert_image_dce.png)
 
      >[!NOTE]
      >
-     >DCE를 사용할 때는 [웹 액세스](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/campaign-ui#ui-access){target="_blank"}(Campaign v8 설명서)에서 Adobe Campaign의 공유 이미지를 삽입할 수 없습니다.
+     >DCE를 사용할 때는 [웹 액세스](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/campaign-ui#ui-access){target="_blank"}(Campaign v8 설명서)에서 Adobe Campaign의 공유 이미지를 삽입할 수 없습니다.
 
 1. 선택 창이 열리면 이미지를 선택한 다음 확인합니다.
 
@@ -113,11 +113,11 @@ Adobe Experience Cloud에서 공유한 Assets을 다음과 같이 이메일 및 
 
 >[!NOTE]
 >
->Adobe Target과의 통합을 사용하는 경우 공유 이미지를 기본 이미지로 사용할 수 있습니다. [이 페이지](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}를 참조하세요(Campaign v8 설명서).
+>Adobe Target과의 통합을 사용하는 경우 공유 이미지를 기본 이미지로 사용할 수 있습니다. [이 페이지](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}를 참조하세요(Campaign v8 설명서).
 
 ## Adobe Target {#target}
 
-이 기능을 사용하는 방법에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}를 참조하세요.
+이 기능을 사용하는 방법에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}를 참조하세요.
 
 온-프레미스 및 하이브리드 배포에 대한 특성은 다음과 같습니다.
 
@@ -148,7 +148,7 @@ Adobe Campaign에서 이 통합을 구성하려면 아래 단계를 따르십시
 
 ## 대상자 공유 {#audience-sharing}
 
-이 기능을 사용하는 방법에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}를 참조하세요.
+이 기능을 사용하는 방법에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}를 참조하세요.
 
 온-프레미스 및 하이브리드 배포에 대한 특성은 다음과 같습니다.
 
