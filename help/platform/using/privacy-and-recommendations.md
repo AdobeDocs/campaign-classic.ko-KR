@@ -61,10 +61,10 @@ Adobe Campaign은 개인 정보와 중요한 데이터를 포함한 많은 양�
 
 다음 개인 정보 항목은 Campaign v7 및 v8에서 일반적으로 사용됩니다. 이러한 문서는 Campaign v8 설명서에 설명되어 있습니다.
 
-* [개인 정보 관리](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}: 규정(GDPR, CCPA, PDPA, LGPD, CACL, VCDPA 및 CPA), 액세스 권한 및 잊혀질 권리, 동의 관리, 데이터 보존 및 권한 관리.
-* [개인 데이터 및 가상 사용자](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: 데이터 컨트롤러, 데이터 처리자 및 데이터 주체 역할.
+* [개인 정보 관리](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}: 규정(GDPR, CCPA, PDPA, LGPD, CACL, VCDPA 및 CPA), 액세스 권한 및 잊혀질 권리, 동의 관리, 데이터 보존 및 권한 관리.
+* [개인 데이터 및 가상 사용자](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: 데이터 컨트롤러, 데이터 처리자 및 데이터 주체 역할.
 * [CCPA(개인 정보 판매 옵트아웃)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}: 개인 데이터 판매 옵트아웃을 저장하고 추적합니다.
-* [추적 기능](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}: 쿠키, 메시지 추적 및 웹 추적.
+* [추적 기능](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}: 쿠키, 메시지 추적 및 웹 추적.
 
 ## Campaign v7의 개인 정보 보호 {#v7-documentation}
 
