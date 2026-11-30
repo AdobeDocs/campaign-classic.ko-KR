@@ -121,7 +121,7 @@ pg_dump mydatabase > mydatabase.sql
 >
 >패키지 내보내기에서 내보낼 라인 수는 1000라인입니다. 옵션 또는 외부 계정 수가 1000개를 초과하는 경우 여러 번 내보내기를 수행해야 합니다.
 > 
->자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"}(Campaign v8 설명서)을 참조하세요.
+>자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"}(Campaign v8 설명서)을 참조하세요.
 
 >[!NOTE]
 >
