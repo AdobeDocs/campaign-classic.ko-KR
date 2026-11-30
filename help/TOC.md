@@ -8,10 +8,10 @@ user-guide-description: Adobe Campaign Classic v7의 제품 설명서입니다.
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: 130c4ff598cebc007b35158b6f85310c3fc54609
 workflow-type: tm+mt
-source-wordcount: '1350'
-ht-degree: 97%
+source-wordcount: '1227'
+ht-degree: 96%
 ---
 
 # Adobe Campaign Classic v7 설명서 {#using}
@@ -42,16 +42,7 @@ ht-degree: 97%
   + 프로필 관리 {#profile-management}
     + [프로필 정보](platform/using/about-profiles.md)
     + [데이터 업데이트](platform/using/updating-data.md)
-  + 데이터 가져오기 및 내보내기 {#importing-and-exporting-data}
-    + 일반 가져오기 및 내보내기 만들기 {#generic-imports-exports}
-      + [작업 실행 모니터링](platform/using/monitoring-jobs-execution.md)
-      + [일반 가져오기 샘플](platform/using/import-operations-samples.md)
-    + 데이터 암호화 및 압축 관리 {#managing-data-encryption-compression}
-      + [처리하기 전에 파일 압축 풀기 또는 암호 해독](platform/using/unzip-decrypt.md)
-      + [처리하기 전에 파일 압축 또는 암호화](platform/using/zip-encrypt.md)
-    + 모범 사례 및 문제 해결 {#best-practices}
-      + [가져오기 및 내보내기 모범 사례](platform/using/import-export-best-practices.md)
-      + [SFTP 서버 모범 사례 및 문제 해결](platform/using/sftp-server-usage.md)
+  + [데이터 가져오기 및 내보내기](platform/using/import-and-export-data.md)
   + 권한 {#permissions}
     + [사용 권한 시작](platform/using/access-management.md)
     + 기본 인증(이전) {#native}
@@ -269,14 +260,6 @@ ht-degree: 97%
     + [탐색기 계층 편집](configuration/using/edition.md)
   + 사용자 정의 수신자 테이블 사용 {#use-a-custom-recipient-table}
     + [사용자 정의 수신자 테이블 정보](configuration/using/about-custom-recipient-table.md)
-    + [스키마 특성](configuration/using/schema-characteristics.md)
-    + [대상 매핑](configuration/using/target-mapping.md)
-    + [인터페이스 구성](configuration/using/configuring-the-interface.md)
-    + [시드 주소](configuration/using/seed-addresses.md)
-    + [필터 만들기](configuration/using/creating-filters.md)
-    + [워크플로를 사용하여 프로필 목록 만들기](configuration/using/creating-a-profile-list-with-a-workflow.md)
-    + [워크플로 관리](configuration/using/managing-workflows.md)
-    + [보고서 관리](configuration/using/managing-reports.md)
   + 웹 추적 설정 {#setting-up-web-tracking}
     + [웹 추적 정보](configuration/using/about-web-tracking.md)
     + [웹 추적 모드](configuration/using/web-tracking-mode.md)
@@ -391,12 +374,6 @@ ht-degree: 97%
 + [!DNL Adobe CX Enterprise]과(와) 통합 {#integrating-with-adobe-experience-cloud}
   + [Campaign 통합 시작](integrations/using/about-campaign-integrations.md)
   + [Adobe 기술 계정 만들기](integrations/using/oauth-technical-account.md)
-  + Adobe Experience Cloud 트리거 {#experience-triggers}
-    + [&#x200B; [!DNL Experience Cloud Triggers]로 작업](integrations/using/about-triggers.md)
-    + [파이프라인 구성](integrations/using/configuring-pipeline.md)
-    + [사용자 정의 구현을 위한 이벤트 구성](integrations/using/events.md)
-    + [파이프라인 모니터링](integrations/using/pipeline-monitoring.md)
-    + [파이프라인 문제 해결](integrations/using/pipeline-troubleshooting.md)
   + Adobe Experience Platform 소스 및 대상 {#aep-sources-destinations}
     + [소스 및 대상 작업](integrations/using/get-started-sources-destinations.md)
     + [Adobe Experience Platform 대상자를 Campaign으로 수집](integrations/using/ingest-aep-data.md)
@@ -404,20 +381,7 @@ ht-degree: 97%
   + Adobe Analytics 커넥터{#analytics-connector}
     + [Adobe Analytics 커넥터 시작](integrations/using/gs-aa.md)
     + [Adobe Analytics 커넥터 프로비전](integrations/using/adobe-analytics-provisioning.md)
-  + 대상자 공유 {#audience-sharing}
-    + [&#x200B; [!DNL Adobe CX Enterprise]와 대상자 공유](integrations/using/sharing-audiences-with-adobe-experience-cloud.md)
-    + [Adobe에 요청 제출](integrations/using/submitting-request-to-adobe.md)
-    + [&#x200B; [!DNL Adobe Campaign]에서 공유 대상자 통합 구성](integrations/using/configuring-shared-audiences-integration-in-adobe-campaign.md)
-    + {hide-from-toc}[문제 해결](integrations/using/integrations-troubleshooting.md)
-    + [대상자 가져오기 및 내보내기](integrations/using/importing-and-exporting-audiences.md)
-  + 자산 공유 {#asset-sharing}
-    + [&#x200B; [!DNL Adobe CX Enterprise]와 에셋 공유](integrations/using/sharing-assets-with-adobe-experience-cloud.md)
-    + [&#x200B; [!DNL Assets] 액세스 구성](integrations/using/configuring-access-to-assets.md)
-    + [공유 에셋 삽입](integrations/using/inserting-a-shared-asset.md)
-  + Adobe Experience Manager {#adobe-experience-manager}
-    + [통합 구성](integrations/using/configuring-the-integration.md)
-  + Adobe Target {#adobe-target}
-    + [&#x200B; [!DNL Adobe Target]과의 통합 구성](integrations/using/configuring-the-integration-with-adobe-target.md)
+  + [기타 v7 통합 특성](integrations/using/other-v7-specificities.md)
 + 소셜 미디어와 통합 {#integrating-with-social-media}
   + [소셜 마케팅 정보](social/using/about-social-marketing.md)
 + 기술 노트 {#technotes}

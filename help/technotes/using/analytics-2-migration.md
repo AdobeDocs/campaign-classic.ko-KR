@@ -17,7 +17,7 @@ feature_v2:
 subfeature_v2:
   - id: cbcf4d90-26be-46e2-b16a-aebc529dc41e
     internal-label: Analytics integration
-source-git-commit: 9c678f353d367115bc188da80f07e018c44e2612
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '889'
 ht-degree: 3%
@@ -50,7 +50,7 @@ Adobe Analytics 1.4 API가 [수명이 종료됨](https://developer.adobe.com/ana
 1. [Adobe Analytics 2.0 변경 내용이 포함된 빌드로 Campaign 환경을 업그레이드](../../production/using/build-upgrade.md)합니다. [!UICONTROL Help > About...]에서 실행 중인 빌드를 확인할 수 있습니다([Campaign 버전을 확인하는 방법](../../platform/using/launching-adobe-campaign.md#getting-your-campaign-version) 참조).
 1. 다음 단계가 인스턴스에 따라 다르므로 위의 사용 사례 중 인스턴스에 적용되는 사례를 검토하십시오.
 1. 리마케팅 흐름을 사용하는 경우 [!UICONTROL webAnalyticsFindConverted] 워크플로우에는 Adobe Analytics 2.0과 데이터를 교환하기 위한 전용 SFTP 채널이 필요합니다. 이를 다음과 같이 설정합니다. 그렇지 않으면 다음 단계로 건너뜁니다.
-   1. 다른 외부 SFTP 통합에 적용해야 하는 것과 동일한 [SFTP 서버 모범 사례](../../platform/using/sftp-server-usage.md)를 따라 키 기반 인증을 사용하여 인스턴스에 SFTP 서버를 구축합니다. Adobe은 시작하는 데 도움이 되는 [샘플 SFTP 설정 스크립트](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"}를 제공합니다.
+   1. 다른 외부 SFTP 통합에 적용해야 하는 것과 동일한 [SFTP 서버 모범 사례](../../platform/using/import-and-export-data.md)를 따라 키 기반 인증을 사용하여 인스턴스에 SFTP 서버를 구축합니다. Adobe은 시작하는 데 도움이 되는 [샘플 SFTP 설정 스크립트](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"}를 제공합니다.
    1. 새 빌드와 함께 제공된 스크립트를 실행하여 Adobe Analytics에서 해당 서버의 연결 세부 사항을 등록합니다.
 
       ```

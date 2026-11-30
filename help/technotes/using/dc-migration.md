@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Security
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '1557'
 ht-degree: 2%
@@ -66,7 +66,7 @@ ht-degree: 2%
 * **MID/RT** - Adobe Cloud에서 호스팅되는 메시지 실행 서버(일괄 캠페인의 경우 MID, 실시간 단일 메시지의 경우 RT)
 * **연간 업그레이드 프로그램** - 이 프로그램은 향상된 보안, 향상된 지원, 향상된 유지 관리 및 안정성을 제공합니다. 또한 향후 업그레이드를 보다 쉽게 수행할 수 있으며 Campaign의 새로운 기능에 액세스할 수 있습니다.  [자세히 알아보기](../../rn/using/rn-overview.md#yearly-upgrade).
 * **AWS** - Amazon Web Services(Amazon Public Cloud)
-* **SFTP** - 보안 파일 전송 프로토콜입니다. [자세히 알아보기](../../platform/using/sftp-server-usage.md).
+* **SFTP** - 보안 파일 전송 프로토콜입니다. [자세히 알아보기](../../platform/using/import-and-export-data.md).
 
 
 >[!NOTE]

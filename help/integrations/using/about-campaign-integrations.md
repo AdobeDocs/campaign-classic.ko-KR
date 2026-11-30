@@ -3,7 +3,6 @@ product: campaign
 title: Campaign 통합 정보
 description: 다른 Adobe 솔루션을 사용하여 다양한 기능을 Campaign과 결합할 수 있습니다
 feature: Overview
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 audience: integrations
 content-type: reference
 level: Intermediate, Experienced
@@ -39,9 +38,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
-source-wordcount: '790'
+source-wordcount: '921'
 ht-degree: 4%
 ---
 # Adobe Campaign 통합 시작 {#about-campaign-integrations}
@@ -83,6 +82,47 @@ Adobe Experience Cloud ID 서비스(ID 서비스)는 [!DNL CX Enterprise]의 모
 
 다음 표는 사용 가능한 [!DNL CX Enterprise] 통합 문서에 대한 액세스를 제공합니다.
 
+### v7 및 v8에 공통되는 통합 {#v8-documentation}
+
+이러한 통합은 Campaign v7 및 v8에서 일반적으로 사용됩니다. 이러한 문서는 Campaign v8 설명서에만 설명되어 있습니다. 온-프레미스 및 하이브리드 배포에만 적용되는 정보는 표에 연결된 페이지에서 사용할 수 있습니다.
+
+<table> 
+ <thead> 
+  <tr> 
+   <th> 솔루션 및 앱<br /> </th> 
+   <th> 사용 사례<br /> </th> 
+  </tr> 
+ </thead> 
+ <tbody> 
+  <tr> 
+   <td> <strong>Adobe Experience Manager</strong><br /> </td> 
+   <td> <strong>Adobe Experience Manager</strong>에서 직접 Adobe Campaign 데이터베이스에 매핑된 전자 메일 콘텐츠 또는 양식을 만들려면 이 통합을 구성하십시오.<br /> <p>Adobe Campaign - Adobe Experience Manager 통합에 대해 <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/ac-aem" target="_blank">자세히 알아보기</a>. <a href="other-v7-specificities.md#aem">온-프레미스 및 하이브리드 세부 정보</a>도 참조하세요.</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Adobe Target</strong><br /> </td> 
+   <td> Adobe Campaign에서 만들고 보낸 전자 메일을 열 때 <strong>Adobe Target</strong>에서 동적으로 계산된 이미지를 삽입하도록 이 통합을 구성하십시오.<br /> <p>Adobe Campaign - Adobe Target 통합에 대해 <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/ac-at" target="_blank">자세히 알아보기</a>. <a href="other-v7-specificities.md#target">온-프레미스 및 하이브리드 세부 정보</a>도 참조하세요.</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Adobe Audience Manager</strong><br /> </td> 
+   <td> 사용하는 CX Enterprise 솔루션과 앱 간에 대상자를 공유하도록 이 통합을 구성하십시오.<br /> <p>Adobe Campaign - Adobe Audience Manager 통합에 대해 <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">자세히 알아보기</a>. <a href="other-v7-specificities.md#audience-sharing">온-프레미스 및 하이브리드 세부 정보</a>도 참조하세요.</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Assets</strong><br /> </td> 
+   <td> CX Enterprise 라이브러리의 자산을 Adobe Campaign에서 만든 전자 메일 및 랜딩 페이지에 삽입하도록 이 통합을 구성합니다.<br /> <p>Adobe Campaign - Assets 통합에 대해 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">자세히 알아보기</a>. <a href="other-v7-specificities.md#assets">온-프레미스 및 하이브리드 세부 정보</a>도 참조하세요.</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>AEM Assets</strong><br /> </td> 
+   <td> <strong>AEM Assets</strong> 라이브러리의 자산을 Adobe Campaign에서 만든 전자 메일 및 랜딩 페이지에 삽입하도록 이 통합을 구성하십시오.<br /> <p>Adobe Campaign - AEM Assets 통합에 대해 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">자세히 알아보기</a>. <a href="other-v7-specificities.md#assets">온-프레미스 및 하이브리드 세부 정보</a>도 참조하세요.</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Experience Cloud 트리거</strong><br /> </td> 
+   <td> <strong>Adobe Experience Cloud 트리거</strong>와(과) Adobe Campaign 간의 통합을 구성하여 Adobe Analytics이 웹 사이트에서 추적한 특정 행동에 반응하여 고객에게 개인화된 이메일을 보냅니다.<br /> <p>Adobe Campaign - Experience Cloud 트리거 통합에 대해 <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">자세히 알아보기</a>. <a href="other-v7-specificities.md#triggers">온-프레미스 및 하이브리드 세부 정보</a>도 참조하세요.</p><br /> </td> 
+  </tr> 
+ </tbody> 
+</table>
+
+### V7 통합 {#v7-documentation}
+
 <table> 
  <thead> 
   <tr> 
@@ -98,30 +138,6 @@ Adobe Experience Cloud ID 서비스(ID 서비스)는 [!DNL CX Enterprise]의 모
   <tr> 
    <td> <strong>Adobe IMS(Identity Management System) - Adobe ID</strong><br /> </td> 
    <td> 다른 CX Enterprise 솔루션과 동일한 Adobe ID을 사용하여 Adobe Campaign에 연결하도록 Adobe IMS를 구성합니다.<br /> CX Enterprise 통합에 연결된 특정 기능을 사용하려면 Adobe ID을 사용하여 로그인해야 합니다.<br /> <p>Adobe Campaign을 사용한 Adobe ID 구현에 대해 <a href="../../integrations/using/about-adobe-id.md">자세히 알아보세요</a>.</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Adobe Experience Manager</strong><br /> </td> 
-   <td> <strong>Adobe Experience Manager</strong>에서 직접 Adobe Campaign 데이터베이스에 매핑된 전자 메일 콘텐츠 또는 양식을 만들려면 이 통합을 구성하십시오.<br /> <p>Adobe Campaign - Adobe Experience Manager 통합에 대해 <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/ac-aem" target="_blank">자세히 알아보기</a>(Campaign v8 설명서).</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Adobe Target</strong><br /> </td> 
-   <td> Adobe Campaign에서 만들고 보낸 전자 메일을 열 때 <strong>Adobe Target</strong>에서 동적으로 계산된 이미지를 삽입하도록 이 통합을 구성하십시오.<br /> <p>Adobe Campaign - Adobe Target 통합에 대해 <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/ac-at" target="_blank">자세히 알아보기</a>(Campaign v8 설명서).</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td><strong>Adobe Audience Manager</strong><br /> </td> 
-   <td> 사용하는 CX Enterprise 솔루션과 앱 간에 대상자를 공유하도록 이 통합을 구성하십시오.<br /> <p>Adobe Campaign - Adobe Audience Manager 통합에 대해 <a href="../../integrations/using/sharing-audiences-with-adobe-experience-cloud.md">자세히 알아보기</a>.</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Assets</strong><br /> </td> 
-   <td> CX Enterprise 라이브러리의 자산을 Adobe Campaign에서 만든 전자 메일 및 랜딩 페이지에 삽입하도록 이 통합을 구성합니다.<br /> <p>Adobe Campaign - Assets 통합에 대해 <a href="../../integrations/using/configuring-access-to-assets.md#integrating-with-experience-cloud-assets">자세히 알아보기</a></p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>AEM Assets</strong><br /> </td> 
-   <td> <strong>AEM Assets</strong> 라이브러리의 자산을 Adobe Campaign에서 만든 전자 메일 및 랜딩 페이지에 삽입하도록 이 통합을 구성하십시오.<br /> <p>Adobe Campaign - AEM Assets 통합에 대해 <a href="../../integrations/using/configuring-access-to-assets.md#integrating-with-aem-assets">자세히 알아보기</a>.</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Experience Cloud 트리거</strong><br /> </td> 
-   <td> <strong>Adobe Experience Cloud 트리거</strong>와(과) Adobe Campaign 간의 통합을 구성하여 Adobe Analytics이 웹 사이트에서 추적한 특정 행동에 반응하여 고객에게 개인화된 이메일을 보냅니다.<br /> <p>Adobe Campaign - Experience Cloud 트리거 통합에 대해 <a href="about-triggers.md">자세히 알아보기</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Adobe Analytics 커넥터</strong><br /> </td> 

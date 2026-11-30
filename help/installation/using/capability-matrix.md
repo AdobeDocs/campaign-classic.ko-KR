@@ -18,7 +18,7 @@ feature_v2:
 subfeature_v2:
   - id: e656c701-3899-4db3-989c-de0980ddfffa
     internal-label: Installation
-source-git-commit: 4ae19a379120bb39444c3e81392a7dbb0b6da3ba
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '337'
 ht-degree: 37%
@@ -43,8 +43,8 @@ Adobe Campaign Classic에는 모듈 및 옵션 세트가 포함되어 있습니�
 | 중간 소싱 플랫폼 관리 | 온디맨드 | 온디맨드 | 사용 가능 | [자세히 알아보기](../../installation/using/mid-sourcing-server.md) |
 | Litmus를 통한 받은 편지함 렌더링 | 온디맨드 | 온디맨드 | 사용 가능 | [자세히 알아보기](../../delivery/using/inbox-rendering.md) |
 | IMS와 통합(Adobe ID) | 온디맨드 | 온디맨드 | 온디맨드 | [자세히 알아보기](../../integrations/using/about-adobe-id.md) |
-| 파일 전송을 위한 데이터 암호화/복호화 | 온디맨드 | 사용 가능 | 사용 가능 | [자세히 알아보기](../../platform/using/unzip-decrypt.md) |
-| 파일 압축/압축 해제 | 온디맨드 | 사용 가능 | 사용 가능 | [자세히 알아보기](../../platform/using/unzip-decrypt.md) |
+| 파일 전송을 위한 데이터 암호화/복호화 | 온디맨드 | 사용 가능 | 사용 가능 | [자세히 알아보기](../../platform/using/import-and-export-data.md) |
+| 파일 압축/압축 해제 | 온디맨드 | 사용 가능 | 사용 가능 | [자세히 알아보기](../../platform/using/import-and-export-data.md) |
 | 도메인 이름 위임 | 온디맨드 | 온디맨드 | 사용 불가 | [자세히 알아보기](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/setting-up-new-subdomain.html?lang=ko) |
 | SpamAssassin 설치 | 온디맨드 | 사용 가능 | 사용 가능 | [자세히 보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/deliverability-management/spamassassin){target="_blank"}(Campaign v8 설명서) |
 | 게재 가능성 보고서 액세스 | 사용 가능 | 온디맨드 | 사용 가능 | [자세히 알아보기](../../delivery/using/about-delivery-monitoring.md#deliverability-monitoring) |

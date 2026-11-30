@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
-source-wordcount: '1453'
+source-wordcount: '1468'
 ht-degree: 9%
 ---
 # Campaign Classic 기본 제공 패키지 설치{#installing-campaign-standard-packages}
@@ -223,7 +223,7 @@ ht-degree: 9%
   </tr> 
   <tr> 
    <td> Adobe Experience Cloud 공유 대상 통합<br /> </td> 
-   <td> Adobe CX Enterprise 솔루션 및 앱과 대상/세그먼트를 교환하고 공유할 수 있습니다. IMS가 필요합니다. <a href="../../integrations/using/sharing-audiences-with-adobe-experience-cloud.md">자세히 알아보기</a> <br /> </td> 
+   <td> Adobe CX Enterprise 솔루션 및 앱과 대상/세그먼트를 교환하고 공유할 수 있습니다. IMS가 필요합니다. <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">자세히 알아보기</a>(Campaign v8 설명서) <br /> </td> 
    <td> 마케팅<br /> </td> 
   </tr> 
   <tr> 

@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 59d78c785d8984861fd537c2f64f82a7d2d77fbf
+source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
 workflow-type: tm+mt
-source-wordcount: '2150'
-ht-degree: 0%
+source-wordcount: '2181'
+ht-degree: 1%
 ---
 # Apple 메일 앱의 메일 개인 정보 보호
 
@@ -95,7 +95,7 @@ Adobe Campaign 데이터에서 인사이트를 수집하려면 기본 제공 보
 
 * **[!UICONTROL Operating Systems]** 보고서
 
-  운영 체제 및 버전당 방문자 수를 파악하려면 이 보고서를 사용합니다. [자세히 보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"}(Campaign v8 설명서).
+  운영 체제 및 버전당 방문자 수를 파악하려면 이 보고서를 사용합니다. [자세히 알아보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"}(Campaign v8 설명서).
 
   총 방문자 수와 관련하여 운영 체제당 방문자 수 분류를 볼 수 있습니다.
 
@@ -107,7 +107,7 @@ Adobe Campaign 데이터에서 인사이트를 수집하려면 기본 제공 보
 
 * **[!UICONTROL Breakdown of opens]** 보고서
 
-  운영 체제당 이메일 열람수 비율을 식별하려면 이 보고서를 사용합니다. [자세히 보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"}(Campaign v8 설명서).
+  운영 체제당 이메일 열람수 비율을 식별하려면 이 보고서를 사용합니다. [자세히 알아보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"}(Campaign v8 설명서).
 
   ![](../../reporting/using/assets/dlv_useragent_report.png)
 
@@ -172,7 +172,7 @@ Adobe Campaign 데이터에서 인사이트를 수집하려면 기본 제공 보
 >
 >비프로덕션 환경에서 이 패키지를 테스트하고 확인하는 것이 좋습니다.
 
-[샘플 패키지](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)를 다운로드하고 설치하십시오. [자세히 알아보기](../../platform/using/working-with-data-packages.md#importing-packages).
+[샘플 패키지](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)를 다운로드하고 설치하십시오. [자세히 알아보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"}(Campaign v8 설명서).
 
 패키지를 설치한 후에는 인스턴스에 기본 제공 기술 워크플로우가 포함된 폴더에서 워크플로우에 액세스할 수 있습니다.
 
@@ -369,11 +369,11 @@ Adobe Campaign 데이터에서 인사이트를 수집하려면 기본 제공 보
 
 #### 추적 데이터를 보존하려면 어떻게 해야 합니까?
 
-추적 데이터를 유지하려면 Adobe Campaign에서 정보 시스템으로 내보내야 합니다. [자세히 보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import){target="_blank"}(Campaign v8 설명서).
+추적 데이터를 유지하려면 Adobe Campaign에서 정보 시스템으로 내보내야 합니다. [자세히 알아보기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}(Campaign v8 설명서).
 
 >[!IMPORTANT]
 >
->다음 예제에서는 기본 프로필 스키마인 기본 `nms:Recipient` 스키마에 중점을 둡니다. 사용자 지정 프로필에 첨부된 추가 사용자 지정 대상 매핑을 사용하는 경우 이 내보내기 전략을 모든 사용자 지정 로그 표로 확장하는 것이 좋습니다. [자세히 보기](../../configuration/using/target-mapping.md)
+>다음 예제에서는 기본 프로필 스키마인 기본 `nms:Recipient` 스키마에 중점을 둡니다. 사용자 지정 프로필에 첨부된 추가 사용자 지정 대상 매핑을 사용하는 경우 이 내보내기 전략을 모든 사용자 지정 로그 표로 확장하는 것이 좋습니다. [자세히 알아보기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"}(Campaign v8 설명서).
 
 ##### 원칙
 
