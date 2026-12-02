@@ -11,7 +11,7 @@ nudge: false
 source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
 source-wordcount: '1217'
-ht-degree: 96%
+ht-degree: 99%
 ---
 
 # Adobe Campaign Classic v7 설명서 {#using}
@@ -369,7 +369,7 @@ ht-degree: 96%
     + [보고서에 대한 액세스 구성](reporting/using/configuring-access-to-the-report.md)
     + [보고서에 대한 작업](reporting/using/actions-on-reports.md)
   + [큐브를 사용한 보고서 디자인](reporting/using/ac-cubes.md)
-+ [!DNL Adobe CX Enterprise]과(와) 통합 {#integrating-with-adobe-experience-cloud}
++ [!DNL Adobe CX Enterprise]와(과) 통합 {#integrating-with-adobe-experience-cloud}
   + [Campaign 통합 시작](integrations/using/about-campaign-integrations.md)
   + [Adobe 기술 계정 만들기](integrations/using/oauth-technical-account.md)
   + Adobe Experience Platform 소스 및 대상 {#aep-sources-destinations}
@@ -392,7 +392,7 @@ ht-degree: 96%
     + [기술 운영자를 Developer Console로 마이그레이션](technotes/using/ims-migration.md)
     + [IMS 마이그레이션이 인터페이스에 미치는 영향](technotes/using/impact-ims-migration.md)
   + 업그레이드 및 호환성{#technote-migration}
-    + [Microsoft Edge Chromium 사용](technotes/using/edge-chromium.md)
+    + [Microsoft Edge Chromium 활성화](technotes/using/edge-chromium.md)
     + {hide-from-toc}[Apache 보안 업그레이드](technotes/using/acc-apache-upgrade.md)
     + {hide-from-toc}[2023년 시스템 업그레이드](technotes/using/tech-stack-upgrade.md)
     + {hide-from-toc}[Adobe Analytics 2.0 API로 마이그레이션](technotes/using/analytics-2-migration.md)
@@ -400,7 +400,7 @@ ht-degree: 96%
     + [Apple iOS의 메일 개인 정보 보호](technotes/using/apple-mail-app-privacy-protection.md)
     + [iOS 인증서 업데이트](technotes/using/ios-certificate-update.md)
   + Adobe Managed Services로 마이그레이션{#dc-migration}
-    + {hide-from-toc}[공용 클라우드로 마이그레이션](technotes/using/dc-migration.md)
+    + {hide-from-toc}[공개 클라우드로 마이그레이션](technotes/using/dc-migration.md)
     + {hide-from-toc}[FAQ](technotes/using/dc-migration-faq.md)
   + [GCM 기반 기능](technotes/using/gcm-functions.md)
 + [Campaign 컨트롤 패널](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=ko)
