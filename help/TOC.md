@@ -8,10 +8,10 @@ user-guide-description: Adobe Campaign Classic v7의 제품 설명서입니다.
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1217'
-ht-degree: 96%
+source-wordcount: '1129'
+ht-degree: 99%
 ---
 
 # Adobe Campaign Classic v7 설명서 {#using}
@@ -41,6 +41,7 @@ ht-degree: 96%
     + [프로필 정보](platform/using/about-profiles.md)
     + [데이터 업데이트](platform/using/updating-data.md)
   + [데이터 가져오기 및 내보내기](platform/using/import-and-export-data.md)
+  + [보고 시작](reporting/using/about-reporting.md)
   + 권한 {#permissions}
     + [사용 권한 시작](platform/using/access-management.md)
     + 기본 인증(이전) {#native}
@@ -345,31 +346,7 @@ ht-degree: 96%
     + [표준 엔진 동작 수정](interaction/using/hooks.md)
     + [분산 아키텍처](interaction/using/distributed-architectures.md)
     + [데이터 버퍼 구성](installation/using/interaction-data-buffer.md)
-+ 보고서 디자인 및 공유 {#reporting}
-  + 보고 시작 {#reporting-in-adobe-campaign}
-    + [보고 모범 사례](reporting/using/best-practices.md)
-  + 기본 제공 보고서 액세스 {#accessing-built-in-reports}
-    + [기본 제공 보고서 정보](reporting/using/about-campaign-built-in-reports.md)
-  + 모집단 분석 {#analyzing-populations}
-    + [기술 분석의 정의](reporting/using/about-descriptive-analysis.md)
-    + [첫 번째 기술 분석 보고서 만들기](reporting/using/using-the-descriptive-analysis-wizard.md)
-    + [분석 보고서 관리 및 구성](reporting/using/processing-a-report.md)
-    + [분석 보고 사용 사례](reporting/using/use-cases.md)
-  + 새 보고서 만들기 {#creating-new-reports}
-    + [보고서 디자인의 주요 단계](reporting/using/about-reports-creation-in-campaign.md)
-    + [새 보고서 만들기](reporting/using/creating-a-new-report.md)
-    + [분석 대상 데이터 수집](reporting/using/collecting-data-to-analyze.md)
-    + [컨텍스트 사용](reporting/using/using-the-context.md)
-    + [테이블 만들기](reporting/using/creating-a-table.md)
-    + [차트 만들기](reporting/using/creating-a-chart.md)
-    + [요소 레이아웃](reporting/using/element-layout.md)
-    + [조건부 콘텐츠 정의](reporting/using/defining-a-conditional-content.md)
-    + [고급 기능](reporting/using/advanced-functionalities.md)
-    + [보고서의 속성](reporting/using/properties-of-the-report.md)
-    + [보고서에 대한 액세스 구성](reporting/using/configuring-access-to-the-report.md)
-    + [보고서에 대한 작업](reporting/using/actions-on-reports.md)
-  + [큐브를 사용한 보고서 디자인](reporting/using/ac-cubes.md)
-+ [!DNL Adobe CX Enterprise]과(와) 통합 {#integrating-with-adobe-experience-cloud}
++ [!DNL Adobe CX Enterprise]와(과) 통합 {#integrating-with-adobe-experience-cloud}
   + [Campaign 통합 시작](integrations/using/about-campaign-integrations.md)
   + [Adobe 기술 계정 만들기](integrations/using/oauth-technical-account.md)
   + Adobe Experience Platform 소스 및 대상 {#aep-sources-destinations}
@@ -392,7 +369,7 @@ ht-degree: 96%
     + [기술 운영자를 Developer Console로 마이그레이션](technotes/using/ims-migration.md)
     + [IMS 마이그레이션이 인터페이스에 미치는 영향](technotes/using/impact-ims-migration.md)
   + 업그레이드 및 호환성{#technote-migration}
-    + [Microsoft Edge Chromium 사용](technotes/using/edge-chromium.md)
+    + [Microsoft Edge Chromium 활성화](technotes/using/edge-chromium.md)
     + {hide-from-toc}[Apache 보안 업그레이드](technotes/using/acc-apache-upgrade.md)
     + {hide-from-toc}[2023년 시스템 업그레이드](technotes/using/tech-stack-upgrade.md)
     + {hide-from-toc}[Adobe Analytics 2.0 API로 마이그레이션](technotes/using/analytics-2-migration.md)
@@ -400,7 +377,7 @@ ht-degree: 96%
     + [Apple iOS의 메일 개인 정보 보호](technotes/using/apple-mail-app-privacy-protection.md)
     + [iOS 인증서 업데이트](technotes/using/ios-certificate-update.md)
   + Adobe Managed Services로 마이그레이션{#dc-migration}
-    + {hide-from-toc}[공용 클라우드로 마이그레이션](technotes/using/dc-migration.md)
+    + {hide-from-toc}[공개 클라우드로 마이그레이션](technotes/using/dc-migration.md)
     + {hide-from-toc}[FAQ](technotes/using/dc-migration-faq.md)
   + [GCM 기반 기능](technotes/using/gcm-functions.md)
 + [Campaign 컨트롤 패널](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=ko)

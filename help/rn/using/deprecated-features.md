@@ -43,10 +43,10 @@ topic_v2:
     internal-label: Security
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1846'
-ht-degree: 95%
+source-wordcount: '1862'
+ht-degree: 96%
 ---
 # 사용이 중단되거나 제거된 기능 {#deprecated-and-removed-features}
 
@@ -86,7 +86,7 @@ Campaign Classic 기능을 제거/교체하기 위해 다음 규칙이 적용됩
 </tr>
 <tr>
  <td>Campaign(Neolane) 레거시 SDK</td>
- <td><p>모바일 애플리케이션용 Campaign(Neolane) SDK의 사용이 종료되었습니다. 대신 데이터 수집 UI에서 Adobe Campaign 확장을 구성하여 Adobe Experience Platform 모바일 SDK를 사용하면 됩니다. Adobe Experience Platform Mobile SDK은 모바일 앱에서 Adobe CX Enterprise 솔루션 및 서비스를 강화하는 데 도움이 됩니다. SDK 구성은 데이터 수집 UI를 통해 관리되므로 유연한 구성과 확장 가능한 규칙 기반 통합을 이용할 수 있습니다. <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/push/push-settings">Campaign v8 설명서</a>에서 모바일 앱 채널을 구성하는 방법에 대해 알아봅니다.</p>
+ <td><p>모바일 애플리케이션용 Campaign(Neolane) SDK의 사용이 종료되었습니다. 대신 데이터 수집 UI에서 Adobe Campaign 확장을 구성하여 Adobe Experience Platform 모바일 SDK를 사용하면 됩니다. Adobe Experience Platform 모바일 SDK는 모바일 앱에서 Adobe의 CX Enterprise 솔루션 및 서비스를 구동하는 데 도움이 됩니다. SDK 구성은 데이터 수집 UI를 통해 관리되므로 유연한 구성과 확장 가능한 규칙 기반 통합을 이용할 수 있습니다. <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/push/push-settings">Campaign v8 설명서</a>에서 모바일 앱 채널을 구성하는 방법에 대해 알아봅니다.</p>
 </td>
 </tr>
 <tr>
@@ -135,7 +135,7 @@ Campaign Classic 기능을 제거/교체하기 위해 다음 규칙이 적용됩
   </td>
   </tr>
    <td>보고<br></td>
-   <td><p>Adobe Flash Player EOL에 따라 측정 보고서 및 차트 렌더링 엔진을 더 이상 사용할 수 없습니다. <a href="../../reporting/using/creating-a-new-report.md">자세히 알아보기</a></p>
+   <td><p>Adobe Flash Player EOL에 따라 측정 보고서 및 차트 렌더링 엔진을 더 이상 사용할 수 없습니다. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">자세히 알아보기</a></p>
   </tr>
   <tr>  
    <td>팩스 채널<br></td>
@@ -143,7 +143,7 @@ Campaign Classic 기능을 제거/교체하기 위해 다음 규칙이 적용됩
   </tr>
   <tr>
   <td>Demdex 도메인<br></td>
-  <td><p> Campaign 21.1.3 릴리스부터 대상을 Adobe CX Enterprise으로 가져오고 내보내는 데 사용되는 demdex 도메인은 사용할 수 없습니다. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">자세히 보기</a>(Campaign v8 설명서)</p> 
+  <td><p> Campaign 21.1.3 릴리스부터 대상자를 Adobe CX Enterprise로 가져오고 내보내는 데 사용되는 demdex 도메인은 더 이상 사용할 수 없습니다. <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">자세히 보기</a>(Campaign v8 설명서)</p> 
   </td>
   </tr>
    <tr> 

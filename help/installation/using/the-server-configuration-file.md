@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Optimization
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '8113'
+source-wordcount: '8130'
 ht-degree: 8%
 ---
 # 서버 구성 파일{#the-server-configuration-file}
@@ -729,7 +729,7 @@ phantomjs - -ignore-ssl-errors=true '$(XTK_INSTALL_DIR)/bin/htmlToPdf.js' '-out:
 
 **javaScript** 노드의 다른 매개 변수는 다음과 같습니다. JavaScript 인터프리터의 구성입니다.
 
-자세한 내용은 [보고 설명서](../../reporting/using/actions-on-reports.md#memory-allocation)를 참조하세요.
+자세한 내용은 [보고 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}를 참조하세요.
 
 <table> 
  <thead> 

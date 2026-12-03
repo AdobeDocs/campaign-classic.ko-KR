@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '295'
-ht-degree: 38%
+source-wordcount: '358'
+ht-degree: 32%
 ---
 # 개인 정보 및 동의{#privacy-and-recommendations}
+
+>[!NOTE]
+>
+>Campaign v7에서 v8로 전환하는 과정의 일부로 Campaign Classic 설명서 세트가 간소화 및 재구성되었습니다. 이제 일반적인 기능은 Campaign v8 설명서 세트에서만 사용할 수 있습니다. 개인 정보 관리에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/privacy/security){target=_blank}를 참조하세요.
+>
+>[![이미지](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/privacy/security){target="_blank"}
 
 ## 일반 권장 사항 {#general-recommendations}
 
@@ -63,7 +69,7 @@ Adobe Campaign은 개인 정보와 중요한 데이터를 포함한 많은 양�
 
 * [개인 정보 관리](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}: 규정(GDPR, CCPA, PDPA, LGPD, CACL, VCDPA 및 CPA), 액세스 권한 및 잊혀질 권리, 동의 관리, 데이터 보존 및 권한 관리.
 * [개인 데이터 및 가상 사용자](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: 데이터 컨트롤러, 데이터 처리자 및 데이터 주체 역할.
-* [CCPA(개인 정보 판매 옵트아웃)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}: 개인 데이터 판매 옵트아웃을 저장하고 추적합니다.
+* [CCPA(개인 정보 판매 옵트아웃)](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}: 개인 데이터 판매 옵트아웃을 저장하고 추적합니다.
 * [추적 기능](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}: 쿠키, 메시지 추적 및 웹 추적.
 
 ## Campaign v7의 개인 정보 보호 {#v7-documentation}

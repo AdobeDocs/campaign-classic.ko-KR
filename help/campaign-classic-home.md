@@ -30,14 +30,14 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '934'
-ht-degree: 37%
+source-wordcount: '935'
+ht-degree: 97%
 ---
 # Campaign Classic v7 설명서 {#campaign-classic-documentation}
 
-이 설명서는 **온-프레미스 및 하이브리드** 배포를 위한 Campaign Classic v7에 대해 설명합니다. 설치, 구성, 업그레이드, 작업 및 v7에만 해당하는 기능. 인스턴스가 Adobe(Managed Cloud Services)에서 호스팅되는 경우 [Campaign v8 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/campaign-home){target="_blank"}를 참조하세요. Campaign v8 문서를 같은 방식으로 복사하는 콘텐츠는 더 이상 여기에서 복제되지 않습니다. [v7에서 v8까지](#from-v7-to-v8)를 참조하세요.
+이 설명서는 **온프레미스 및 하이브리드** 배포를 위한 Campaign Classic v7 설치, 구성, 업그레이드, 작업 및 v7에만 해당하는 기능 등을 설명합니다. 인스턴스가 Adobe(Managed Cloud Services)에서 호스팅되는 경우 [Campaign v8 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/campaign-home){target="_blank"}를 참조하세요. Campaign v8에서 동일한 방식으로 문서화하는 콘텐츠는 더 이상 여기에 중복하여 제공하지 않습니다. [v7에서 v8로](#from-v7-to-v8)를 참조하세요.
 
 <!--![](platform/using/assets/do-not-localize/banner_acc_doc.jpg) -->
 
@@ -50,7 +50,7 @@ Adobe Campaign Classic v7 제품 및 설명서의 최신 개선 사항을 살펴
 
 >[!TAB 2026년 10월 릴리스가 공개되었습니다!]
 
-Campaign Classic v7.4.5 - 2026년 10월 빌드(빌드 9420)는 Analytics 외부 계정에 대한 수정 사항, 개인화 보류 상태에서 중단된 게재, 서버 CPU 사용, 간헐적인 데이터 모델 업데이트 오류, 게재 만들기의 스팸 확인 오류 및 반복되는 소프트 바운스 격리를 제공합니다.
+Campaign Classic v7.4.5 - 2026년 10월 빌드(빌드 9420)에서는 Analytics 외부 계정, 개인화 보류 중 상태에서 멈춘 전달, 서버 CPU 사용량, 간헐적인 데이터 모델 업데이트 오류, 전달 생성 시 스팸 검사 오류 및 반복적으로 발생하는 소프트 바운스의 격리와 관련된 문제를 해결합니다.
 
 [![이미지](assets/do-not-localize/learn-more-button.svg)](rn/using/latest-release.md)
 
@@ -99,34 +99,34 @@ Campaign Classic v7.4.5 - 2026년 10월 빌드(빌드 9420)는 Analytics 외부 
     <td>
       <img src="assets/do-not-localize/icon-configure.svg" width="35px">
       <br/>
-      <strong>관리자</strong><br/><a href="production/using/architecture-and-open-ports.md">아키텍처 원칙</a> - <a href="production/using/syslogd-port-and-security-zones.md">Campaign 구성</a> - <a href="platform/using/launching-adobe-campaign.md">Campaign에 연결</a> - <a href="installation/using/external-accounts.md">외부 시스템에 연결</a> - <a href="platform/using/access-management.md">권한</a> - <a href="platform/using/privacy-management.md">개인 정보 및 동의</a> - <a href="production/using/build-upgrade.md">빌드 업그레이드 수행</a> - <a href="delivery/using/about-deliverability.md">전달성</a>
+      <strong>관리자</strong><br/><a href="production/using/architecture-and-open-ports.md">아키텍처 원칙</a> - <a href="production/using/syslogd-port-and-security-zones.md">Campaign 구성</a> - <a href="platform/using/launching-adobe-campaign.md">Campaign에 연결</a> - <a href="installation/using/external-accounts.md">외부 시스템에 연결</a> - <a href="platform/using/access-management.md">권한</a> - <a href="platform/using/privacy-and-recommendations.md">개인 정보 및 동의</a> - <a href="production/using/build-upgrade.md">빌드 업그레이드 수행</a> - <a href="delivery/using/about-deliverability.md">전달성</a>
     </td>
     <td>
       <img src="assets/do-not-localize/icon-send.svg" width="35px">
       <br/>
-      <strong>마케터</strong><br/><a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/campaign-ui" target="_blank">사용자 인터페이스</a>(Campaign v8 설명서) - <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import" target="_blank">데이터 가져오기 및 내보내기</a>(Campaign v8 설명서) - <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/audience/create-audiences/create-audiences" target="_blank">목록 만들기</a>(Campaign v8 설명서) - <a href="delivery/using/about-services-and-subscriptions.md">서비스 및 구독</a> - <a href="delivery/using/communication-channels.md">통신 채널</a> - <a href="delivery/using/about-personalization.md">Personalization</a> - <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/create-message" target="_blank">증명 보내기</a>(Campaign v8 설명서) - <a href="delivery/using/get-started-a-b-testing.md">A/B 테스트</a> - <a href="message-center/using/about-transactional-messaging.md">트랜잭션 메시지</a> - <a href="interaction/using/interaction-and-offer-management.md">상호 작용 및 오퍼 관리</a> - <a href="https://experienceleague.adobe.com/ko/docs/campaign/automation/workflows/introduction/about-workflows" target="_blank">워크플로우 자동화</a>(Campaign v8 설명서) - <a href="https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/set-up-campaigns.html?lang=ko" target="_blank">마케팅 campaign</a> - <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/tracking/tracking" target="_blank">메시지 추적</a>(Campaign v8 설명서) - <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/gs-reporting" target="_blank">보고</a>(Campaign v8 설명서)
+      <strong>마케터</strong><br/><a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/campaign-ui" target="_blank">사용자 인터페이스</a> (Campaign v8 설명서) - <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/import" target="_blank">데이터 가져오기 및 내보내기</a> (Campaign v8 설명서) - <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/audience/create-audiences/create-audiences" target="_blank">목록 만들기</a> (Campaign v8 설명서) - <a href="delivery/using/about-services-and-subscriptions.md">서비스 및 구독</a> - <a href="delivery/using/communication-channels.md">커뮤니케이션 채널</a> - <a href="delivery/using/about-personalization.md">개인화</a> - <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/create-message" target="_blank">증명 보내기</a> (Campaign v8 설명서) - <a href="delivery/using/get-started-a-b-testing.md">A/B 테스트</a> - <a href="message-center/using/about-transactional-messaging.md">트랜잭션 메시지</a> - <a href="interaction/using/interaction-and-offer-management.md">상호 작용 및 오퍼 관리</a> - <a href="https://experienceleague.adobe.com/ko/docs/campaign/automation/workflows/introduction/about-workflows" target="_blank">워크플로로 자동화</a> (Campaign v8 설명서) - <a href="https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/set-up-campaigns.html?lang=ko" target="_blank">마케팅 캠페인</a> - <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/tracking/tracking" target="_blank">메시지 추적</a> (Campaign v8 설명서) - <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/gs-reporting" target="_blank">보고</a> (Campaign v8 설명서)
     </td>
     <td>
       <img src="assets/do-not-localize/icon-dev.svg" width="35px">
       <br/>
-      <strong>개발자</strong><br/><a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/datamodel" target="_blank">데이터 모델 설명</a>(Campaign v8 설명서) - <a href="configuration/using/about-schema-reference.md">스키마 구조</a> - <a href="configuration/using/editing-forms.md">입력 양식</a> - <a href="configuration/using/about-web-services.md">API</a> - <a href="https://experienceleague.adobe.com/ko/tools/campaign-api" target="_blank">JSAPI 참조 설명서</a> - <a href="configuration/using/about-custom-recipient-table.md">사용자 지정 수신자 테이블</a>
+      <strong>개발자</strong><br/><a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/datamodel" target="_blank">데이터 모델 설명</a> (Campaign v8 설명서) - <a href="configuration/using/about-schema-reference.md">스키마 구조</a> - <a href="configuration/using/editing-forms.md">입력 양식</a> - <a href="configuration/using/about-web-services.md">API</a> - <a href="https://experienceleague.adobe.com/ko/tools/campaign-api" target="_blank">JSAPI 참조 설명서</a> - <a href="configuration/using/about-custom-recipient-table.md">사용자 정의 수신자 테이블</a>
     </td>
   </tr>
 </table>
 
-## v7에서 v8까지 {#from-v7-to-v8}
+## v7에서 v8로 {#from-v7-to-v8}
 
-Campaign v8 설명서에 설명된 콘텐츠는 v7 설명서에서 제거되었습니다. 이 표를 사용하여 찾아보십시오.
+Campaign v8 설명서에 설명된 콘텐츠는 v7 설명서에서 제거되었습니다. 이 표에서 찾아보세요.
 
-| 찾고 있는 경우... | Campaign v8 설명서로 이동 |
+| 혹시 찾으시는 항목이... | Campaign v8 설명서로 이동 |
 | --- | --- |
-| 사용자 인터페이스 | [사용자 인터페이스 검색](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/campaign-ui){target="_blank"} |
-| 프로필, 목록, 가져오기 및 내보내기 | [프로필 및 데이터 가져오기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} |
-| 워크플로 | [워크플로우 정보](https://experienceleague.adobe.com/ko/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} |
+| 사용자 인터페이스 | [사용자 인터페이스 살펴보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/campaign-ui){target="_blank"} |
+| 프로필, 목록, 가져오기 및 내보내기 | [프로필 및 데이터 가져오기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} |
+| 워크플로 | [워크플로 정보](https://experienceleague.adobe.com/ko/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} |
 | 마케팅 캠페인 | [마케팅 캠페인 시작](https://experienceleague.adobe.com/ko/docs/campaign/automation/campaign-orchestration/set-up-campaigns){target="_blank"} |
 | 게재 만들기 및 보내기 | [메시지 만들기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
 | 기본 제공 보고서 | [보고 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
-| 권한 | [사용 권한 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |
+| 권한 | [권한 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |
 | 입력 양식 | [입력 양식 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} |
 
 ## 추가 리소스
