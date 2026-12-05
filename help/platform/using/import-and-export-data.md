@@ -44,23 +44,23 @@ Campaign을 사용하면 파일에서 데이터베이스로 데이터를 로드�
 >
 >Campaign v7에서 v8로 전환하는 과정의 일부로 Campaign Classic 설명서 세트가 간소화 및 재구성되었습니다. 이제 일반적인 기능은 Campaign v8 설명서 세트에서만 사용할 수 있습니다. 이 페이지에서는 이러한 페이지를 나열하고 온-프레미스 및 하이브리드 배포에 대한 정보를 설명합니다.
 >
->[![이미지](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"}
+>[![이미지](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"}
 
 ## Campaign v8 설명서에서 가져오기 및 내보내기 {#v8-documentation}
 
-* [데이터 가져오기 및 내보내기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"}(Campaign v8 설명서): 모든 가져오기 및 내보내기 페이지에 대한 개요.
-* [가져오기 및 내보내기 도우미 사용](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}(Campaign v8 설명서): 가져오기 또는 내보내기를 단계별로 구성하고, 필드를 매핑하고, 데이터를 조정하고, 오류를 처리합니다.
-* [가져오기 예](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-operations-samples){target="_blank"}(Campaign v8 설명서): 수신자 목록을 가져오고, 새 레코드를 추가하고, 데이터를 업데이트하고, 삽입하고, 보강하는 일반적인 예입니다.
-* [작업 실행 모니터링](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/monitoring-jobs-execution){target="_blank"}(Campaign v8 설명서): 가져오기 및 내보내기 작업을 추적하고, 해당 로그와 거부를 읽고, 해당 상태를 이해합니다.
-* [파일 압축 및 암호화](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"}(Campaign v8 설명서): 내보낸 파일을 압축하고 암호화하며 가져온 파일의 압축을 풀고 암호를 해독합니다.
-* [SFTP 서버 모범 사례](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"}(Campaign v8 설명서): SFTP 서버를 안전하게 사용하고 연결 문제를 해결합니다.
-* [가져오기 및 내보내기 모범 사례](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-export-best-practices){target="_blank"}(Campaign v8 설명서): 데이터의 일관성을 유지하고 일반적인 오류를 방지합니다.
+* [데이터 가져오기 및 내보내기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"}(Campaign v8 설명서): 모든 가져오기 및 내보내기 페이지에 대한 개요.
+* [가져오기 및 내보내기 도우미 사용](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}(Campaign v8 설명서): 가져오기 또는 내보내기를 단계별로 구성하고, 필드를 매핑하고, 데이터를 조정하고, 오류를 처리합니다.
+* [가져오기 예](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/import-operations-samples){target="_blank"}(Campaign v8 설명서): 수신자 목록을 가져오고, 새 레코드를 추가하고, 데이터를 업데이트하고, 삽입하고, 보강하는 일반적인 예입니다.
+* [작업 실행 모니터링](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/monitoring-jobs-execution){target="_blank"}(Campaign v8 설명서): 가져오기 및 내보내기 작업을 추적하고, 해당 로그와 거부를 읽고, 해당 상태를 이해합니다.
+* [파일 압축 및 암호화](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"}(Campaign v8 설명서): 내보낸 파일을 압축하고 암호화하며 가져온 파일의 압축을 풀고 암호를 해독합니다.
+* [SFTP 서버 모범 사례](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"}(Campaign v8 설명서): SFTP 서버를 안전하게 사용하고 연결 문제를 해결합니다.
+* [가져오기 및 내보내기 모범 사례](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/import-export-best-practices){target="_blank"}(Campaign v8 설명서): 데이터의 일관성을 유지하고 일반적인 오류를 방지합니다.
 
 ## 온-프레미스 및 하이브리드 배포용 {#on-premise-hybrid}
 
 ### 압축 및 암호화 유틸리티 설치 {#install-utilities}
 
-Adobe Campaign 설치가 온프레미스에 있는 경우 사용할 유틸리티(예: GPG 또는 GZIP)와 애플리케이션 서버에 필요한 키(암호화 키)를 설치합니다. 그런 다음 [파일 압축 및 암호화](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"}에 설명된 단계를 따릅니다(Campaign v8 설명서).
+Adobe Campaign 설치가 온프레미스에 있는 경우 사용할 유틸리티(예: GPG 또는 GZIP)와 애플리케이션 서버에 필요한 키(암호화 키)를 설치합니다. 그런 다음 [파일 압축 및 암호화](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"}에 설명된 단계를 따릅니다(Campaign v8 설명서).
 
 ### 전처리 명령 구성 {#preprocessing-commands}
 
@@ -74,7 +74,7 @@ Campaign 컨트롤 패널에서 생성된 키가 있는 파일의 암호를 해�
 
 ### &quot;호스트 이름을 확인할 수 없습니다&quot; 오류 문제 해결 {#resolve-host-name}
 
-파일이 &quot;호스트 이름을 확인할 수 없습니다&quot; 오류와 함께 실패하면 세션 로그 및 허용 목록에 추가하다 전송 확인은 [SFTP 서버 모범 사례](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"}에 설명되어 있습니다(Campaign v8 설명서). 또한 Adobe Campaign 서버에 액세스할 수 있는 경우 다음을 확인하십시오.
+파일이 &quot;호스트 이름을 확인할 수 없습니다&quot; 오류와 함께 실패하면 세션 로그 및 허용 목록에 추가하다 전송 확인은 [SFTP 서버 모범 사례](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"}에 설명되어 있습니다(Campaign v8 설명서). 또한 Adobe Campaign 서버에 액세스할 수 있는 경우 다음을 확인하십시오.
 
 1. 서버 이름이 로컬 DNS 서버에 추가되었는지 확인합니다.
 1. 그렇다면 Adobe Campaign 서버에서 다음 명령을 실행하여 IP 주소를 가져옵니다.

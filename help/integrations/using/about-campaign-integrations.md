@@ -108,11 +108,11 @@ Adobe Experience Cloud ID 서비스(ID 서비스)는 [!DNL CX Enterprise]의 모
   </tr> 
   <tr> 
    <td> <strong>Assets</strong><br /> </td> 
-   <td> CX Enterprise 라이브러리의 자산을 Adobe Campaign에서 만든 전자 메일 및 랜딩 페이지에 삽입하도록 이 통합을 구성합니다.<br /> <p>Adobe Campaign - Assets 통합에 대해 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">자세히 알아보기</a>. <a href="other-v7-specificities.md#assets">온-프레미스 및 하이브리드 세부 정보</a>도 참조하세요.</p><br /> </td> 
+   <td> CX Enterprise 라이브러리의 자산을 Adobe Campaign에서 만든 전자 메일 및 랜딩 페이지에 삽입하도록 이 통합을 구성합니다.<br /> <p>Adobe Campaign - Assets 통합에 대해 <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">자세히 알아보기</a>. <a href="other-v7-specificities.md#assets">온-프레미스 및 하이브리드 세부 정보</a>도 참조하세요.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>AEM Assets</strong><br /> </td> 
-   <td> <strong>AEM Assets</strong> 라이브러리의 자산을 Adobe Campaign에서 만든 전자 메일 및 랜딩 페이지에 삽입하도록 이 통합을 구성하십시오.<br /> <p>Adobe Campaign - AEM Assets 통합에 대해 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">자세히 알아보기</a>. <a href="other-v7-specificities.md#assets">온-프레미스 및 하이브리드 세부 정보</a>도 참조하세요.</p><br /> </td> 
+   <td> <strong>AEM Assets</strong> 라이브러리의 자산을 Adobe Campaign에서 만든 전자 메일 및 랜딩 페이지에 삽입하도록 이 통합을 구성하십시오.<br /> <p>Adobe Campaign - AEM Assets 통합에 대해 <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">자세히 알아보기</a>. <a href="other-v7-specificities.md#assets">온-프레미스 및 하이브리드 세부 정보</a>도 참조하세요.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Experience Cloud 트리거</strong><br /> </td> 

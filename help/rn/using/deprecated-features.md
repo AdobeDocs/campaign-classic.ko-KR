@@ -135,7 +135,7 @@ Campaign Classic 기능을 제거/교체하기 위해 다음 규칙이 적용됩
   </td>
   </tr>
    <td>보고<br></td>
-   <td><p>Adobe Flash Player EOL에 따라 측정 보고서 및 차트 렌더링 엔진을 더 이상 사용할 수 없습니다. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">자세히 알아보기</a></p>
+   <td><p>Adobe Flash Player EOL에 따라 측정 보고서 및 차트 렌더링 엔진을 더 이상 사용할 수 없습니다. <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">자세히 알아보기</a></p>
   </tr>
   <tr>  
    <td>팩스 채널<br></td>

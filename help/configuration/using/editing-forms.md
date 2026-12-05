@@ -43,9 +43,9 @@ ht-degree: 4%
 >
 >Campaign v7에서 v8로 전환하는 과정의 일부로 Campaign Classic 설명서 세트가 간소화 및 재구성되었습니다. 이제 일반적인 기능은 Campaign v8 설명서 세트에서만 사용할 수 있습니다. 입력 양식을 만들고, 수정하고, 유효성을 검사하는 방법은 Campaign v8 설명서를 참조하십시오.
 >
->[![이미지](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
+>[![이미지](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
 
 ## Campaign v8 설명서의 입력 양식 {#v8-documentation}
 
-* [양식 편집](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}(Campaign v8 설명서): 양식 유형, 이미지, 단순 또는 다중 페이지 양식 만들기, 팩터리 양식 수정 및 양식 유효성 검사
+* [양식 편집](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}(Campaign v8 설명서): 양식 유형, 이미지, 단순 또는 다중 페이지 양식 만들기, 팩터리 양식 수정 및 양식 유효성 검사
 * [입력 양식](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"}(Campaign v8 설명서): 입력 양식의 구조, 서식, 컨테이너 및 컨트롤.

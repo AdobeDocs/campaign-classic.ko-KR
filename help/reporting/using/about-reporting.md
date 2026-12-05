@@ -45,9 +45,9 @@ Adobe Campaign을 사용하면 기본 제공 보고서, 설명 분석, 사용자
 
 * [보고서 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"}: 보고 도구 및 기본 제공 보고서.
 * [기본 제공 보고서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports){target="_blank"}: 액세스 방법, [글로벌 보고서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports){target="_blank"} 및 [게재 보고서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/ac-reports/delivery-reports){target="_blank"}.
-* [보고 모범 사례](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/best-practices){target="_blank"}: 요구 사항을 분석하고 보고서 디자인을 최적화합니다.
-* [모집단 분석](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/analyzing-populations/about-descriptive-analysis){target="_blank"}: 도우미를 사용하여 설명 분석 보고서를 만들고, 관리하고, 사용 사례를 관리합니다.
-* [새 보고서 만들기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/custom-reports){target="_blank"}: 사용자 지정 보고서를 만드는 주요 단계, [새 보고서 만들기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report){target="_blank"}, 데이터, 테이블, 차트, 레이아웃, 조건부 콘텐츠, 고급 기능, 속성, 액세스 및 작업 수집.
+* [보고 모범 사례](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/best-practices){target="_blank"}: 요구 사항을 분석하고 보고서 디자인을 최적화합니다.
+* [모집단 분석](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/analyzing-populations/about-descriptive-analysis){target="_blank"}: 도우미를 사용하여 설명 분석 보고서를 만들고, 관리하고, 사용 사례를 관리합니다.
+* [새 보고서 만들기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/custom-reports){target="_blank"}: 사용자 지정 보고서를 만드는 주요 단계, [새 보고서 만들기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report){target="_blank"}, 데이터, 테이블, 차트, 레이아웃, 조건부 콘텐츠, 고급 기능, 속성, 액세스 및 작업 수집.
 * [큐브로 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/cubes/gs-cubes){target="_blank"}: 큐브와 표시기를 만들고 피벗 테이블을 사용하여 데이터를 탐색합니다.
 
 ## Campaign v7의 보고 세부 사항 {#v7-specificities}
