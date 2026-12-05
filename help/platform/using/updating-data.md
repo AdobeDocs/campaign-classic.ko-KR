@@ -118,7 +118,7 @@ ht-degree: 2%
 
    ![](assets/s_ncs_user_export_list_start.png)
 
-   내보내기 도우미를 구성하는 방법에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}(Campaign v8 설명서)을 참조하십시오.
+   내보내기 도우미를 구성하는 방법에 대한 자세한 내용은 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}(Campaign v8 설명서)을 참조하십시오.
 
 ## 서비스 구독 {#subscribing-to-a-service}
 

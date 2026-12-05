@@ -77,7 +77,7 @@ AEM 전용 보안 영역을 만드는 것이 좋습니다. 자세한 내용은 [
 
 ## 자산 {#assets}
 
-이 기능을 사용하는 방법에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}를 참조하세요.
+이 기능을 사용하는 방법에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}를 참조하세요.
 
 온-프레미스 및 하이브리드 배포에 대한 특성은 다음과 같습니다.
 
@@ -87,7 +87,7 @@ Adobe Experience Cloud에서 공유한 Assets을 다음과 같이 이메일 및 
 
 1. 새 이메일 또는 새 랜딩 페이지를 만듭니다.
 
-   Adobe Experience Manager 자산 라이브러리의 자산을 사용하는 경우 [통합을 구성](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets#integrating-with-aem-assets){target="_blank"}할 때 만든 게재 템플릿을 사용하십시오(Campaign v8 설명서).
+   Adobe Experience Manager 자산 라이브러리의 자산을 사용하는 경우 [통합을 구성](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/configuring-access-to-assets#integrating-with-aem-assets){target="_blank"}할 때 만든 게재 템플릿을 사용하십시오(Campaign v8 설명서).
 
    이 특정 템플릿이 없는 경우 게재 **속성**&#x200B;에서 **[!UICONTROL Content editing mode]**(**[!UICONTROL Advanced]** 탭)이 **DCE**(으)로 설정되어 있고 AEM Assets 리소스 라이브러리에 액세스하는 데 사용할 AEM 외부 계정이 제공되었는지 확인하십시오.
 
@@ -107,7 +107,7 @@ Adobe Experience Cloud에서 공유한 Assets을 다음과 같이 이메일 및 
 
 1. 선택 창이 열리면 이미지를 선택한 다음 확인합니다.
 
-   Adobe Campaign 인스턴스가 구성되는 방식에 따라 사용 가능한 이미지는 Adobe Experience Cloud 라이브러리 또는 AEM Assets 라이브러리에서 제공됩니다. [Assets에 대한 액세스 구성](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}(Campaign v8 설명서) 섹션을 참조하십시오.
+   Adobe Campaign 인스턴스가 구성되는 방식에 따라 사용 가능한 이미지는 Adobe Experience Cloud 라이브러리 또는 AEM Assets 라이브러리에서 제공됩니다. [Assets에 대한 액세스 구성](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}(Campaign v8 설명서) 섹션을 참조하십시오.
 
    ![](assets/dam_shared_image_selection.png)
 

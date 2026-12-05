@@ -729,7 +729,7 @@ phantomjs - -ignore-ssl-errors=true '$(XTK_INSTALL_DIR)/bin/htmlToPdf.js' '-out:
 
 **javaScript** 노드의 다른 매개 변수는 다음과 같습니다. JavaScript 인터프리터의 구성입니다.
 
-자세한 내용은 [보고 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}를 참조하세요.
+자세한 내용은 [보고 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}를 참조하세요.
 
 <table> 
  <thead> 

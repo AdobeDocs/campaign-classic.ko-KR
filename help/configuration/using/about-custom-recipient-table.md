@@ -52,11 +52,11 @@ Adobe Campaign은 기본 제공 함수 및 프로세스가 연결된 기본 제�
 ## Campaign v8 설명서에서 사용자 지정 수신자 테이블 사용 {#v8-documentation}
 
 * [사용자 지정 수신자 테이블 사용](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}(Campaign v8 설명서): 원칙, 이점, 권장 사항 및 제한 사항.
-* [스키마 특성](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"}(Campaign v8 설명서): 사용자 지정 수신자 테이블에 필요한 스키마.
-* [대상 매핑](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"}(Campaign v8 설명서): 사용자 지정 테이블 및 대상 매핑에 연결된 스키마를 만듭니다.
-* [인터페이스 구성](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"}(Campaign v8 설명서): 사용자 지정 테이블에서 작동하도록 콘솔을 구성합니다.
-* [시드 주소](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"}(Campaign v8 설명서): 사용자 지정 테이블에 시드 주소를 사용합니다.
-* [필터 만들기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"}(Campaign v8 설명서): 사용자 지정 테이블에 대해 미리 정의된 필터를 만듭니다.
-* [워크플로우를 사용하여 프로필 목록 만들기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"}(Campaign v8 설명서): 타깃팅 워크플로우를 사용하여 목록을 만듭니다.
-* [워크플로 관리](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"}(Campaign v8 설명서): 사용자 지정 표에 워크플로를 기본으로 합니다.
-* [보고서 관리](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"}(Campaign v8 설명서): 기본 수신자 표에 의존하는 보고서를 조정하십시오.
+* [스키마 특성](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"}(Campaign v8 설명서): 사용자 지정 수신자 테이블에 필요한 스키마.
+* [대상 매핑](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"}(Campaign v8 설명서): 사용자 지정 테이블 및 대상 매핑에 연결된 스키마를 만듭니다.
+* [인터페이스 구성](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"}(Campaign v8 설명서): 사용자 지정 테이블에서 작동하도록 콘솔을 구성합니다.
+* [시드 주소](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"}(Campaign v8 설명서): 사용자 지정 테이블에 시드 주소를 사용합니다.
+* [필터 만들기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"}(Campaign v8 설명서): 사용자 지정 테이블에 대해 미리 정의된 필터를 만듭니다.
+* [워크플로우를 사용하여 프로필 목록 만들기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"}(Campaign v8 설명서): 타깃팅 워크플로우를 사용하여 목록을 만듭니다.
+* [워크플로 관리](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"}(Campaign v8 설명서): 사용자 지정 표에 워크플로를 기본으로 합니다.
+* [보고서 관리](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"}(Campaign v8 설명서): 기본 수신자 표에 의존하는 보고서를 조정하십시오.
