@@ -36,7 +36,7 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: 8d0251fca564105652db7015893d93c5429e0c43
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1643'
 ht-degree: 100%
 ---
@@ -64,7 +64,7 @@ Adobe는 심각한 취약점을 해결하는 Adobe Campaign Classic 보안 업�
 
 _2026년 10월 15일_
 
-#### 해결 사항 {#fixes-7-4-5}
+#### 수정 사항 {#fixes-7-4-5}
 
 * Analytics 외부 계정이 &quot;Gone&quot;(410) 오류로 실패할 수 있는 문제를 해결했습니다. (NEO-99019)
 * 해당 메시지가 성공적으로 전송되었음에도 일부 게재가 개인화 보류 중 상태에 멈춰 있는 문제를 해결했습니다. (NEO-94471)
