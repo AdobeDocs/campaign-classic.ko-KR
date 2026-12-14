@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '1480'
+source-wordcount: '1493'
 ht-degree: 8%
 ---
 # Campaign Classic 기본 제공 패키지 설치{#installing-campaign-standard-packages}
@@ -158,7 +158,7 @@ ht-degree: 8%
   </tr> 
   <tr> 
    <td> 콘텐츠 관리자<br /> </td> 
-   <td> 반복 뉴스레터 또는 웹 사이트를 만든 다음 메시지의 유효성을 검사하고 게시합니다. <a href="../../delivery/using/about-content-management.md">자세히 알아보기</a> <br /> </td> 
+   <td> 반복 뉴스레터 또는 웹 사이트를 만든 다음 메시지의 유효성을 검사하고 게시합니다. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">자세히 알아보기</a> <br /> </td> 
    <td> </td>
   </tr> 
   <tr> 

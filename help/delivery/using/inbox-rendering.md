@@ -2,7 +2,6 @@
 product: campaign
 title: Campaign의 받은 편지함 렌더링
 description: 이메일 렌더링을 캡처하고 전용 보고서에서 사용할 수 있도록 하는 방법을 알아봅니다
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Inbox Rendering, Monitoring, Email Rendering
 role: User
 exl-id: a3294e70-ac96-4e51-865f-b969624528ce
@@ -44,10 +43,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '312'
-ht-degree: 8%
+source-wordcount: '285'
+ht-degree: 3%
 ---
 # 받은 편지함 렌더링{#inbox-rendering}
 
@@ -59,9 +58,7 @@ Adobe Campaign은 [Litmus](https://litmus.com/email-testing) 웹 기반 전자 �
 >
 >[![이미지](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/deliverability-management/inbox-rendering){target="_blank"}
 
-## 받은 편지함 렌더링 활성화 {#activating-inbox-rendering}
-
-[!BADGE 온-프레미스 및 하이브리드]{type=Caution url="https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/architecture-and-hosting-models/hosting-models-lp/hosting-models.html?lang=ko" tooltip="온-프레미스 및 하이브리드 배포에만 적용"}
+## 온-프레미스 및 하이브리드 활성화 {#on-premise-hybrid-activation}
 
 호스팅 및 하이브리드 클라이언트의 경우 Adobe 기술 지원 및 컨설턴트에 의해 인스턴스에서 받은 편지함 렌더링을 구성합니다. 자세한 내용은 Adobe 계정 담당자에게 문의하십시오.
 

@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 양식 편집
+title: 입력 양식
 description: 양식 편집
 feature: Configuration
 role: Developer
@@ -29,13 +29,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '150'
-ht-degree: 4%
+ht-degree: 12%
 ---
 
-# 양식 편집{#editing-forms}
+# 입력 양식{#editing-forms}
 
 마케터와 연산자는 입력 양식을 사용하여 레코드를 만들고, 수정하고, 미리 봅니다. Forms은 정보를 시각적으로 표시합니다.
 

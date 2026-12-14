@@ -1,8 +1,7 @@
 ---
 product: campaign
-title: 개인화 시작하기
+title: 게재 개인화
 description: Campaign에서 메시지를 개인화하고 조건부 콘텐츠를 사용하는 방법을 알아봅니다
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Personalization
 role: User
 exl-id: 555082a2-1b62-4aa4-b80c-77b1a1ef9491
@@ -36,12 +35,12 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '391'
-ht-degree: 2%
+source-wordcount: '387'
+ht-degree: 1%
 ---
-# 개인화 시작하기{#about-personalization}
+# 게재 개인화{#about-personalization}
 
 Adobe Campaign을 통해 각 수신자의 프로필과 관심사에 맞는 메시지를 전송할 수 있도록 게재를 개인화할 수 있습니다.
 

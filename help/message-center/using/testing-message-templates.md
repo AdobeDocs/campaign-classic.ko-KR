@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 트랜잭션 메시지 템플릿 테스트
+title: 메시지 템플릿
 description: Adobe Campaign Classic에서 미리 보고 테스트하기 위해 트랜잭션 메시지의 시드 주소를 관리하는 방법을 알아봅니다
 feature: Transactional Messaging, Message Center, Templates
 audience: message-center
@@ -26,12 +26,12 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '298'
-ht-degree: 1%
+source-wordcount: '294'
+ht-degree: 2%
 ---
-# 트랜잭션 메시지 템플릿 테스트 {#testing-message-templates}
+# 메시지 템플릿{#testing-message-templates}
 
 [메시지 템플릿](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/real-time/transactional-template){target="_blank"}(Campaign v8 설명서)이 준비되면 아래 단계에 따라 미리 보고 테스트하십시오.
 

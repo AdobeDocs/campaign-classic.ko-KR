@@ -45,7 +45,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 586c6688e2abd3b6e55389bd1fa219d2c596d07d
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
 source-wordcount: '1002'
 ht-degree: 3%
@@ -111,8 +111,8 @@ Adobe Campaign Classic에서 **게재 가능성 모니터링**&#x200B;은(는) *
 **온-프레미스 설치**&#x200B;의 경우 게재 가능성 모니터링에 대한 몇 가지 추가 지침을 참조하세요.
 
 * 전체 플랫폼에 대한 [게재 처리량](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#delivery-throughput){target="_blank"}(Campaign v8 설명서)을 정기적으로 확인하여 원본 설정과 일치하는지 확인하십시오.
-* 게재 템플릿에 [다시 시도](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure)가 올바르게 설정되었는지(다시 시도 기간 30분 및 20번 이상 다시 시도) 확인하십시오.
-* [바운스](delivery-failures-quarantine.md#bounce-mail-management) 사서함에 액세스할 수 있고 계정이 곧 만료되지 않는지 정기적으로 확인하십시오.
+* 게재 템플릿에 [다시 시도](communication-channels.md)가 올바르게 설정되었는지(다시 시도 기간 30분 및 20번 이상 다시 시도) 확인하십시오.
+* [바운스](delivery-failures-quarantine.md#bounce-mail-config) 사서함에 액세스할 수 있고 계정이 곧 만료되지 않는지 정기적으로 확인하십시오.
 * [게재 대시보드](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"}에서 액세스할 수 있는 각 게재 처리량을 확인하여 게재 콘텐츠의 유효성과 일치하는지 확인합니다(예: &#39;플래시 판매&#39;는 일 수가 아닌 분 단위로 제공되어야 함).
 * 웨이브를 사용할 때 다음 웨이브가 트리거되기 전에 각 웨이브가 완료되기에 충분한 시간이 있는지 확인합니다.
 * 오류 수와 새 [격리](delivery-failures-quarantine.md)이(가) 다른 게재와 일치하는지 확인하십시오.
@@ -122,7 +122,7 @@ Adobe Campaign Classic에서 **게재 가능성 모니터링**&#x200B;은(는) *
 
 **하이브리드/온-프레미스 배포**&#x200B;에서 게재 문제가 발생하면 특정 작업을 수행할 수 있습니다.
 
-* [전달성 문제](../../production/using/performance-and-throughput-issues.md#deliverability_issues)
+* [전달성 문제](../../production/using/performance-and-throughput-issues.md#deliverability-issues)
 * [이미지 표시 문제](../../production/using/image-display-issues.md)
 * [게재 성능 문제](delivery-performance-troubleshooting.md)
 * [임시 파일 문제](../../production/using/temporary-files.md) - *온-프레미스 고객 전용*

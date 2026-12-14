@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d7e5f68c0d2e0b94fd5cfdf2981bed29f33d9f62
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
 source-wordcount: '1721'
 ht-degree: 2%
@@ -57,7 +57,7 @@ ht-degree: 2%
 >
 >이 페이지는 하이브리드 및 온-프레미스 배포의 바운스 메일 및 격리 관리를 위한 **Campaign Classic v7별 구성**&#x200B;을 문서화합니다.
 
-## 게재 실패 이해
+## 게재 실패 이해 {#understanding-delivery-failures}
 
 일반적인 게재 실패 개념, 오류 유형 및 문제 해결 지침은 [Campaign v8 게재 실패 이해 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/monitor/delivery-failures){target="_blank"}를 참조하세요.
 
@@ -73,7 +73,7 @@ ht-degree: 2%
 
 >[!NOTE]
 >
->Campaign v8 Managed Cloud Services 사용자의 경우 바운스 사서함 구성이 Adobe에서 수행되고 관리됩니다. 구성이 필요하지 않습니다.
+>Campaign v8 Managed Cloud Services 사용자의 경우 바운스 사서함 구성은 Adobe에서 수행하고 관리합니다. 구성이 필요하지 않습니다.
 
 ### 반송 메일 조건 관리 {#bounce-mail-qualification-management}
 
@@ -143,7 +143,7 @@ Adobe Campaign은 이 메시지를 필터링하여 변수 콘텐츠(예: ID, 날
 <!--![](assets/tech_quarant_domain_rules_02.png)-->
 
 * **보낸 사람 ID**, **도메인 키**, **DKIM** 및 **S/MIME**&#x200B;과 같은 특정 ID 표준 및 암호화 키를 활성화할지 여부를 선택할 수 있습니다.
-* **SMTP 릴레이** 매개 변수를 사용하면 특정 도메인에 대한 릴레이 서버의 IP 주소와 포트를 구성할 수 있습니다. 이 작업에 대한 자세한 정보는 [이 섹션](../../installation/using/configuring-campaign-server.md#smtp-relay)을 참조하십시오.
+* **SMTP 릴레이** 매개 변수를 사용하면 특정 도메인에 대한 릴레이 서버의 IP 주소와 포트를 구성할 수 있습니다. 이 작업에 대한 자세한 정보는 [이 섹션](../../installation/using/configuring-campaign-server.md)을 참조하십시오.
 
 보낸 사람 주소에 메시지가 **[!UICONTROL on behalf of]**&#x200B;을(를) 표시하는 경우 Microsoft의 오래된 고유 전자 메일 인증 표준인 **보낸 사람 ID**&#x200B;로 전자 메일에 서명하지 않도록 합니다. **[!UICONTROL Sender ID]** 옵션이 활성화된 경우 해당 상자를 선택 취소하고 [Adobe 고객 지원 센터](https://helpx.adobe.com/kr/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html)에 문의하십시오. 전달성은 영향을 받지 않습니다.
 
@@ -167,7 +167,7 @@ MX 관리에 대한 자세한 내용은 [이 섹션](../../installation/using/em
 
 >[!NOTE]
 >
->Campaign v8 Managed Cloud Services 사용자의 경우 MX 규칙 및 이메일 흐름 관리는 Adobe에서 관리 인프라의 일부로 관리됩니다. 특정 사용 사례에 맞게 MX 설정을 조정해야 하는 경우 Adobe 고객 지원 센터에 문의하십시오.
+>Campaign v8 Managed Cloud Services 사용자의 경우, MX 규칙 및 이메일 흐름 관리는 Adobe에서 관리되는 인프라의 일부로 관리됩니다. 특정 사용 사례에 맞게 MX 설정을 조정해야 하는 경우 Adobe 고객 지원 센터에 문의하십시오.
 
 ## 격리 관리 {#quarantine-management}
 
@@ -195,7 +195,7 @@ MX 관리에 대한 자세한 내용은 [이 섹션](../../installation/using/em
 
 >[!NOTE]
 >
->Campaign v8 관리 Cloud Services 사용자의 경우, 다시 시도 설정 및 오류 임계값은 IP 성능 및 도메인 평판에 따라 Adobe에서 관리합니다. 구성이 필요하지 않습니다.
+>Campaign v8 Managed Cloud Services 사용자의 경우, 다시 시도 설정 및 오류 임계값은 IP 성능 및 도메인 평판을 기반으로 Adobe에서 관리합니다. 구성이 필요하지 않습니다.
 
 ### 데이터베이스 정리 워크플로 {#database-cleanup-workflow}
 

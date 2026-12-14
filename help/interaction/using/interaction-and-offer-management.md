@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 상호 작용 및 오퍼 관리
+title: 상호 작용 시작
 description: 자격 규칙에 따라 담당자에게 최상의 오퍼를 보내는 방법을 알아봅니다
 feature: Interaction, Offers
 exl-id: 62b8fdcd-8423-496c-8407-ab89a3a70721
@@ -22,14 +22,12 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77efa1dcdb82a478e93565e84099d568f6a5f5fe
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '545'
 ht-degree: 2%
 ---
-# 상호 작용 및 오퍼 관리{#interaction-and-offer-management}
-
-
+# 상호 작용 시작{#interaction-and-offer-management}
 
 상호 작용을 사용하면 지정된 연락처(고객 또는 타겟)와의 상호 작용 중에 단일 또는 여러 개의 조정된 오퍼를 만들어 실시간으로 응답할 수 있습니다. 예를 들어, 단순 통신 메시지, 하나 또는 여러 제품이나 서비스에 대한 특별 오퍼일 수 있습니다.
 

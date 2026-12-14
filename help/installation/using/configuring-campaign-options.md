@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '3898'
+source-wordcount: '3934'
 ht-degree: 1%
 ---
 # Campaign Classic 옵션 목록{#configuring-campaign-options}
@@ -318,11 +318,11 @@ ht-degree: 1%
  <tbody> 
   <tr> 
    <td> <span class="uicontrol">NcmResourcesDir</span> <br /> </td> 
-   <td> Adobe Campaign 클라이언트 콘솔에 게시할 리소스 위치입니다. <a href="../../delivery/using/formatting.md#image-referencing">이 섹션</a>.<br />을 참조하세요. </td> 
+   <td> Adobe Campaign 클라이언트 콘솔에 게시할 리소스 위치입니다. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">이 섹션</a>.<br />을 참조하세요. </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmResourcesDirPreview</span> <br /> </td> 
-   <td> Adobe Campaign 클라이언트 콘솔에서 미리 볼 수 있는 리소스의 위치입니다. <a href="../../delivery/using/formatting.md#image-referencing">이 섹션</a>.<br />을 참조하세요. </td> 
+   <td> Adobe Campaign 클라이언트 콘솔에서 미리 볼 수 있는 리소스의 위치입니다. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">이 섹션</a>.<br />을 참조하세요. </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_DefaultIgnoredImage</span> <br /> </td> 
@@ -342,7 +342,7 @@ ht-degree: 1%
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmPublishingDir</span> <br /> </td> 
-   <td> 발행물 루트 폴더입니다.<br /> HTML 및 텍스트 콘텐츠 생성에 대한 자세한 내용은 <a href="../../delivery/using/using-a-content-template.md">이 섹션</a>.<br />을 참조하세요. </td> 
+   <td> 발행물 루트 폴더입니다.<br /> HTML 및 텍스트 콘텐츠 생성에 대한 자세한 내용은 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">이 섹션</a>.<br />을 참조하세요. </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkImageUrl</span> <br /> </td> 

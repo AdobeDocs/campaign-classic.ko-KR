@@ -37,9 +37,9 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '368'
 ht-degree: 3%
 ---
 # DM 채널 정보{#about-direct-mail-channel}
@@ -67,15 +67,15 @@ DM 채널에 대한 자세한 내용은 [Campaign v8 설명서](https://experien
 Campaign v8 설명서에서 전자 메일 게재 만들기 및 대상 정의 **과(와) 관련된 주요 단계를 알아봅니다**.
 
 * [DM 게재 만들기](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=ko#creating-a-direct-mail-delivery){target="_blank"}: DM 게재를 만드는 데 필요한 여러 단계에 대해 알아봅니다.
-* [DM 대상자 정의](#defining-the-direct-mail-audience){target="_blank"}: 타겟팅된 프로필을 식별하여 DM 게재 대상자를 정의하는 방법을 알아봅니다.
-* [DM 콘텐츠 정의](#defining-the-direct-mail-content){target="_blank"}: 개인화 요소 및 데이터 필드를 포함하여 DM 게재 콘텐츠를 정의하는 방법을 알아봅니다.
+* [DM 대상자 정의](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=ko#defining-the-direct-mail-audience){target="_blank"}: 타겟팅된 프로필을 식별하여 DM 게재 대상자를 정의하는 방법을 알아봅니다.
+* [DM 콘텐츠 정의](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=ko#defining-the-direct-mail-content){target="_blank"}: 개인화 요소 및 데이터 필드를 포함하여 DM 게재 콘텐츠를 정의하는 방법을 알아봅니다.
 
 >[!TAB DM 유효성 검사 및 보내기]
 
 Campaign v8 설명서&#x200B;**에서 DM 게재의 유효성을 검사하고 보내는 방법을 알아보려면 다음 페이지를 참조하십시오.**
 
-* [게재 유효성 검사](#validating){target="_blank"}: 분석 결과와 출력 파일의 내용을 확인하는 방법을 알아봅니다.
-* [게재 보내기](#start-delivery){target="_blank"}: 추출 파일을 생성하여 DM 게재를 보내는 방법을 알아봅니다.
+* [게재 유효성 검사](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=ko#validating){target="_blank"}: 분석 결과와 출력 파일의 내용을 확인하는 방법을 알아봅니다.
+* [게재 보내기](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=ko#start-delivery){target="_blank"}: 추출 파일을 생성하여 DM 게재를 보내는 방법을 알아봅니다.
 
 
 
