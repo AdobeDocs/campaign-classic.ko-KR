@@ -1,8 +1,7 @@
 ---
 product: campaign
-title: 서비스 및 구독 정보
+title: 서비스 및 구독
 description: Adobe Campaign에서 서비스 및 구독 시작
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Subscriptions
 role: User
 exl-id: eb72f19a-7669-4596-bf9b-8c0ce22b67bf
@@ -35,17 +34,35 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3e213ecc670d5a3cb8299c092ccbb5303858327d
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '159'
-ht-degree: 5%
+source-wordcount: '219'
+ht-degree: 3%
 ---
-# 서비스 및 구독 정보{#about-services-and-subscriptions}
+# 서비스 및 구독{#about-services-and-subscriptions}
 
-Adobe Campaign을 사용하면 뉴스레터와 같은 정보 서비스를 만들고 관리하고 이러한 서비스에 대한 구독을 관리할 수 있습니다. 예를 들어 특정 제품 카테고리, 테마 또는 웹 사이트 영역에 대한 전문가 뉴스레터, 다양한 유형의 경고 메시지 구독 및 실시간 알림과 같은 여러 서비스를 동시에 정의할 수 있습니다. [구독 관리](managing-subscriptions.md)를 참조하세요.
-
-또한 게재 수신자가 자신의 소셜 또는 전문 네트워크 구성원과 공유할 수 있도록 할 수도 있습니다. 이렇게 하려면 게재에 관련 링크를 삽입합니다. 그런 다음 관련 페이지에 대한 방문 횟수뿐만 아니라 이 공유 프로세스를 추적할 수 있습니다. 자세한 내용은 [바이럴 및 소셜 마케팅](viral-and-social-marketing.md)을 참조하세요.
+Adobe Campaign을 사용하면 뉴스레터와 같은 정보 서비스를 만들고 관리하고 이러한 서비스에 대한 구독을 관리할 수 있습니다. 예를 들어 특정 제품 카테고리, 테마 또는 웹 사이트 영역에 대한 전문가 뉴스레터, 다양한 유형의 경고 메시지 구독 및 실시간 알림과 같은 여러 서비스를 동시에 정의할 수 있습니다.
 
 >[!NOTE]
 >
->이 기능은 Adobe Campaign에 기본적으로 제공됩니다. 선택적 애플리케이션인 소셜 마케팅을 사용하면 Facebook 및 X(이전 명칭: Twitter)를 통해 고객 및 잠재 고객에게 연락할 수 있습니다.
+>Campaign v7에서 v8로 전환하는 과정의 일부로 Campaign Classic 설명서 세트가 간소화 및 재구성되었습니다. 이제 일반적인 기능은 Campaign v8 설명서 세트에서만 사용할 수 있습니다.
+
+>[!BEGINTABS]
+
+>[!TAB 서비스 및 구독 설명서]
+
+서비스 및 구독에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}를 참조하세요.
+
+
+[![이미지](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+
+
+>[!TAB 구독 및 공유]
+
+서비스, 구독 및 게재 공유를 관리하는 방법에 대해 알아보세요. **Campaign v8 설명서**:
+
+* [구독 관리](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: 정보 서비스를 만들고 관리하며 구독을 관리합니다.
+* [바이럴 및 소셜 마케팅](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: 수신자가 네트워크와 게재를 공유하고 공유를 추적할 수 있도록 합니다.
+
+
+>[!ENDTABS]

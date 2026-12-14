@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 소셜 마케팅 정보
+title: 소셜 미디어와 통합
 description: Campaign을 사용하여 Twitter를 통해 고객과 상호 작용하는 방법 알아보기
 feature: Social Marketing
 audience: social
@@ -23,12 +23,12 @@ subfeature_v2:
     internal-label: Twitter integration
   - id: c35aa8ae-39a1-5077-a11b-97cb512e4004
     internal-label: Social Marketing
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '99'
-ht-degree: 15%
+source-wordcount: '101'
+ht-degree: 16%
 ---
-# 소셜 마케팅 정보{#about-social-marketing}
+# 소셜 미디어와 통합{#about-social-marketing}
 
 소셜 네트워크 관리를 위해 설계된 **소셜 네트워크 관리**(소셜 마케팅) 응용 프로그램을 사용하면 X(이전 Twitter)를 통해 고객 및 잠재 고객과 상호 작용할 수 있습니다.
 

@@ -8,9 +8,9 @@ user-guide-description: Adobe Campaign Classic v7의 제품 설명서입니다.
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '1129'
+source-wordcount: '1014'
 ht-degree: 99%
 ---
 
@@ -47,8 +47,7 @@ ht-degree: 99%
     + 기본 인증(이전) {#native}
       + [운영자 만들기 및 관리](platform/using/access-management-operators.md)
       + [그룹 만들기 및 관리](platform/using/access-management-groups.md)
-  + CRM 커넥터 {#connectors}
-    + [CRM 커넥터 시작](platform/using/crm-connectors.md)
+  + [CRM 커넥터](platform/using/crm-connectors.md)
 + 설치 및 구성 {#installing-campaign-classic}
   + 아키텍처 원칙 {#architecture-and-hosting-models}
     + [일반 아키텍처](installation/using/general-architecture.md)
@@ -244,8 +243,7 @@ ht-degree: 99%
     + [데이터 스키마 구조](configuration/using/structure-of-a-data-schema.md)
     + [스키마 다시 생성](configuration/using/regenerating-schemas.md)
     + [스키마 편집 사례](configuration/using/examples-of-schemas-edition.md)
-  + 입력 양식 {#input-forms}
-    + [양식 편집](configuration/using/editing-forms.md)
+  + [입력 양식](configuration/using/editing-forms.md)
   + API {#api}
     + [웹 서비스 정보](configuration/using/about-web-services.md)
     + [웹 서비스 호출](configuration/using/web-service-calls.md)
@@ -257,8 +255,7 @@ ht-degree: 99%
   + 탐색 계층 {#navigation-hierarchy}
     + [탐색기 계층 구성](configuration/using/configuration.md)
     + [탐색기 계층 편집](configuration/using/edition.md)
-  + 사용자 정의 수신자 테이블 사용 {#use-a-custom-recipient-table}
-    + [사용자 정의 수신자 테이블 정보](configuration/using/about-custom-recipient-table.md)
+  + [사용자 정의 수신자 테이블 사용](configuration/using/about-custom-recipient-table.md)
   + 웹 추적 설정 {#setting-up-web-tracking}
     + [웹 추적 정보](configuration/using/about-web-tracking.md)
     + [웹 추적 모드](configuration/using/web-tracking-mode.md)
@@ -274,6 +271,7 @@ ht-degree: 99%
   + {hide-from-toc}[게재 설정 - 숨김](delivery/using/delivery-settings.md)
   + [이메일 보내기](delivery/using/about-email-channel.md)
   + SMS 보내기 {#sending-messages-on-mobiles}
+    + [SMS 메시지 기본 정보](delivery/using/about-sms-channel.md)
     + SMS 채널 구성 {#sms-set-up}
       + [독립형 인스턴스에서 SMS 구성](delivery/using/sms-set-up.md)
       + [중간 소싱 인프라에 SMS 구성](delivery/using/sms-set-up-mid.md)
@@ -284,28 +282,10 @@ ht-degree: 99%
   + 푸시 알림 보내기 {#sending-push-notifications}
     + {hide-from-toc}[문제 해결 - 숨김](delivery/using/push-troubleshooting.md)
   + [다이렉트 메일 보내기](delivery/using/about-direct-mail-channel.md)
-  + 게재 개인화 {#personalizing-deliveries}
-    + [개인화 정보](delivery/using/about-personalization.md)
-  + 시드 주소 사용 {#using-seed-addresses}
-    + [활용 사례: 기준 시드 주소 선택](delivery/using/use-case-selecting-seed-addresses-on-criteria.md)
-    + [활용 사례: 필드 대체 구성](delivery/using/use-case-configuring-the-field-substitution.md)
-  + A/B 테스트 {#a-b-testing}
-    + [A/B 테스트 시작](delivery/using/get-started-a-b-testing.md)
-    + [A/B 테스트 구성](delivery/using/configuring-a-b-testing.md)
-    + 사용 사례 {#use-case}
-      + [이 활용 사례 정보](delivery/using/a-b-testing-use-case.md)
-      + [타겟팅 워크플로 만들기](delivery/using/a-b-testing-uc-targeting-workflow.md)
-      + [모집단 샘플 구성](delivery/using/a-b-testing-uc-population-samples.md)
-      + [게재 템플릿 만들기](delivery/using/a-b-testing-uc-delivery-templates.md)
-      + [게재 구성](delivery/using/a-b-testing-uc-configuring-deliveries.md)
-      + [스크립트 만들기](delivery/using/a-b-testing-uc-script.md)
-      + [최종 게재 정의](delivery/using/a-b-testing-uc-final-delivery.md)
-      + [워크플로 시작](delivery/using/a-b-testing-uc-start-workflow.md)
-      + [결과 분석](delivery/using/a-b-testing-uc-analyzing.md)
-  + 서비스 및 구독 {#subscriptions-and-referrals}
-    + [서비스 및 구독 정보](delivery/using/about-services-and-subscriptions.md)
-    + [구독 관리](delivery/using/managing-subscriptions.md)
-    + [바이럴 및 소셜 마케팅](delivery/using/viral-and-social-marketing.md)
+  + [게재 개인화](delivery/using/about-personalization.md)
+  + [시드 주소 사용](delivery/using/about-seed-addresses.md)
+  + [A/B 테스트](delivery/using/about-a-b-testing.md)
+  + [서비스 및 구독](delivery/using/about-services-and-subscriptions.md)
   + 게재 모니터링 {#monitoring-deliveries}
     + [게재 성능 모니터링](delivery/using/about-delivery-monitoring.md)
     + [메시지 추적](delivery/using/about-message-tracking.md)
@@ -316,29 +296,17 @@ ht-degree: 99%
     + [전달성의 정의](delivery/using/about-deliverability.md)
     + [받은 편지함 렌더링](delivery/using/inbox-rendering.md)
     + [문제 해결](delivery/using/deliverability-faq.md)
-  + 콘텐츠 관리 모듈 {#content-management}
-    + [콘텐츠 관리 정보](delivery/using/about-content-management.md)
-    + [콘텐츠 관리자 리소스 및 원칙](delivery/using/content-manager-resources-and-principles.md)
-    + [활용 사례: 콘텐츠 관리 만들기](delivery/using/use-case-creating-content-management.md)
-    + [데이터 스키마](delivery/using/data-schemas.md)
-    + [입력 양식](delivery/using/input-forms.md)
-    + [양식화](delivery/using/formatting.md)
-    + [게시 템플릿](delivery/using/publication-templates.md)
-    + [콘텐츠 템플릿 사용](delivery/using/using-a-content-template.md)
-    + [콘텐츠 강화](delivery/using/enriching-content.md)
-    + [워크플로를 통한 자동화](delivery/using/automating-via-workflows.md)
+  + [콘텐츠 관리 모듈](delivery/using/content-management-module.md)
 + 트랜잭션 메시지 {#transactional-messaging}
   + [트랜잭션 메시지 시작](message-center/using/about-transactional-messaging.md)
   + 트랜잭션 메시지 구성 {#configure-transactional-messaging}
     + [트랜잭션 메시지 아키텍처](message-center/using/transactional-messaging-architecture.md)
     + [인스턴스 구성](message-center/using/configuring-instances.md)
     + [추가 구성](message-center/using/additional-configurations.md)
-  + 메시지 템플릿 {#message-templates}
-    + [메시지 템플릿 테스트](message-center/using/testing-message-templates.md)
+  + [메시지 템플릿](message-center/using/testing-message-templates.md)
   + [사용 사례](message-center/using/transactional-email-with-attachments.md)
 + 오퍼 관리 {#managing-offers}
-  + 상호 작용 시작 {#interaction-overview}
-    + [상호 작용 및 오퍼 관리](interaction/using/interaction-and-offer-management.md)
+  + [상호 작용 시작](interaction/using/interaction-and-offer-management.md)
   + 고급 매개 변수 {#advanced-parameters}
     + [고급 매개 변수 사용](interaction/using/using-advanced-parameters.md)
     + [추가 데이터](interaction/using/additional-data.md)
@@ -357,8 +325,7 @@ ht-degree: 99%
     + [Adobe Analytics 커넥터 시작](integrations/using/gs-aa.md)
     + [Adobe Analytics 커넥터 프로비전](integrations/using/adobe-analytics-provisioning.md)
   + [기타 v7 통합 특성](integrations/using/other-v7-specificities.md)
-+ 소셜 미디어와 통합 {#integrating-with-social-media}
-  + [소셜 마케팅 정보](social/using/about-social-marketing.md)
++ [소셜 미디어와 통합](social/using/about-social-marketing.md)
 + 기술 노트 {#technotes}
   + [하드웨어 크기 조정 권장 사항](technotes/using/hardware-sizing.md)
   + [향상된 MTA로 보내기](delivery/using/sending-with-enhanced-mta.md)
