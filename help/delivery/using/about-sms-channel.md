@@ -49,22 +49,22 @@ SMS 채널에 대한 자세한 내용은 [Campaign v8 설명서](https://experie
 
 Campaign v8 설명서에서 SMS 게재를 만들고 보내는 주요 단계 **을(를) 배웁니다**.
 
-* [SMS 게재 만들기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"}: SMS 게재를 만드는 방법을 알아봅니다.
-* [콘텐츠 정의](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"}: SMS 게재의 콘텐츠를 정의하고 개인화하는 방법을 알아봅니다.
-* [대상 선택](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"}: SMS 게재 대상을 설정하는 방법을 알아봅니다.
-* [SMS 증명 보내기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"}: SMS 게재의 증명을 보내는 방법을 알아봅니다.
-* [대상자에게 보내기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"}: 대상자에게 SMS 게재를 보내는 방법을 알아봅니다.
+* [SMS 게재 만들기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"}: SMS 게재를 만드는 방법을 알아봅니다.
+* [콘텐츠 정의](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"}: SMS 게재의 콘텐츠를 정의하고 개인화하는 방법을 알아봅니다.
+* [대상 선택](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"}: SMS 게재 대상을 설정하는 방법을 알아봅니다.
+* [SMS 증명 보내기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"}: SMS 게재의 증명을 보내는 방법을 알아봅니다.
+* [대상자에게 보내기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"}: 대상자에게 SMS 게재를 보내는 방법을 알아봅니다.
 
 
 >[!TAB SMS 채널 구성]
 
 Campaign v8 설명서&#x200B;**에서 SMS 채널**&#x200B;을(를) 구성하는 방법을 알아보려면 다음 페이지를 참조하십시오.
 
-* [SMS 게재 설정](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/sms-delivery-settings){target="_blank"}: SMS 게재를 설정하는 방법을 알아봅니다.
-* [SMPP 외부 계정 설정](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-external-account){target="_blank"}: SMPP 외부 계정을 구성하는 방법을 알아봅니다.
-* [SMPP 연결 확인](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"}: SMPP 연결의 유효성을 검사하는 방법을 알아봅니다.
-* [중간 소싱 인프라](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"}: 중간 소싱 인프라에서 SMS 게재를 구성하는 방법을 알아봅니다.
-* [SMPP 커넥터 설명](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"}: 게재에서 SMPP 커넥터 설정에 대해 알아봅니다.
+* [SMS 게재 설정](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/sms/config-sms/sms-delivery-settings){target="_blank"}: SMS 게재를 설정하는 방법을 알아봅니다.
+* [SMPP 외부 계정 설정](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/sms/config-sms/smpp-external-account){target="_blank"}: SMPP 외부 계정을 구성하는 방법을 알아봅니다.
+* [SMPP 연결 확인](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"}: SMPP 연결의 유효성을 검사하는 방법을 알아봅니다.
+* [중간 소싱 인프라](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"}: 중간 소싱 인프라에서 SMS 게재를 구성하는 방법을 알아봅니다.
+* [SMPP 커넥터 설명](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"}: 게재에서 SMPP 커넥터 설정에 대해 알아봅니다.
 
 
 >[!ENDTABS]
