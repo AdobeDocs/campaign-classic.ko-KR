@@ -127,13 +127,13 @@ Campaign v8 설명서에 설명된 콘텐츠는 v7 설명서에서 제거되었�
 | 게재 만들기 및 보내기 | [메시지 만들기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
 | 보고서, 설명 분석 및 큐브 | [보고 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
 | A/B 테스트 | [A/B 테스트 시작](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"} |
-| 시드 주소 | [시드 주소](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} |
+| 시드 주소 | [시드 주소](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} |
 | 서비스 및 구독 | [구독 관리](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} |
 | 콘텐츠 관리 모듈 | [콘텐츠 관리 정보](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"} |
 | 권한 | [권한 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |
 | 입력 양식 | [입력 양식 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} |
-| 스키마 및 데이터 모델 | [스키마 작업](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"} |
-| 개인 정보 보호 및 동의 | [개인 정보 관리](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security){target="_blank"} |
+| 스키마 및 데이터 모델 | [스키마 작업](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"} |
+| 개인 정보 보호 및 동의 | [개인 정보 관리](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/privacy/security){target="_blank"} |
 
 ## 추가 리소스
 
