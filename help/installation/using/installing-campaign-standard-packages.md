@@ -158,7 +158,7 @@ ht-degree: 8%
   </tr> 
   <tr> 
    <td> 콘텐츠 관리자<br /> </td> 
-   <td> 반복 뉴스레터 또는 웹 사이트를 만든 다음 메시지의 유효성을 검사하고 게시합니다. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">자세히 알아보기</a> <br /> </td> 
+   <td> 반복 뉴스레터 또는 웹 사이트를 만든 다음 메시지의 유효성을 검사하고 게시합니다. <a href="https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">자세히 알아보기</a> <br /> </td> 
    <td> </td>
   </tr> 
   <tr> 

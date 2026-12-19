@@ -51,18 +51,18 @@ Adobe Campaign을 사용하면 뉴스레터와 같은 정보 서비스를 만들
 
 >[!TAB 서비스 및 구독 설명서]
 
-서비스 및 구독에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}를 참조하세요.
+서비스 및 구독에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}를 참조하세요.
 
 
-[![이미지](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+[![이미지](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
 
 
 >[!TAB 구독 및 공유]
 
 서비스, 구독 및 게재 공유를 관리하는 방법에 대해 알아보세요. **Campaign v8 설명서**:
 
-* [구독 관리](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: 정보 서비스를 만들고 관리하며 구독을 관리합니다.
-* [바이럴 및 소셜 마케팅](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: 수신자가 네트워크와 게재를 공유하고 공유를 추적할 수 있도록 합니다.
+* [구독 관리](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: 정보 서비스를 만들고 관리하며 구독을 관리합니다.
+* [바이럴 및 소셜 마케팅](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: 수신자가 네트워크와 게재를 공유하고 공유를 추적할 수 있도록 합니다.
 
 
 >[!ENDTABS]

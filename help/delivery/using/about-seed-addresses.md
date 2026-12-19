@@ -49,8 +49,8 @@ ht-degree: 3%
 
 Campaign v8 설명서&#x200B;**에서 시드 주소**&#x200B;을(를) 사용하는 방법을 알아보세요.
 
-* [사용 사례: 기준에서 시드 주소 선택](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}: 특정 선택 기준에 따라 시드 주소를 선택합니다.
-* [사용 사례: 필드 대체를 구성합니다](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"}: 시드 주소의 빈 필드를 받는 사람 목록의 값으로 채웁니다.
+* [사용 사례: 기준에서 시드 주소 선택](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}: 특정 선택 기준에 따라 시드 주소를 선택합니다.
+* [사용 사례: 필드 대체를 구성합니다](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"}: 시드 주소의 빈 필드를 받는 사람 목록의 값으로 채웁니다.
 
 
 >[!ENDTABS]
