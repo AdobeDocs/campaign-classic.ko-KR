@@ -39,32 +39,32 @@ A/B 테스트를 통해 여러 버전의 게재를 모집단 샘플로 보낸 �
 
 >[!TAB A/B 테스트 설명서]
 
-A/B 테스트에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target=_blank}를 참조하세요.
+A/B 테스트에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target=_blank}를 참조하세요.
 
 
-[![이미지](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"}
+[![이미지](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"}
 
 
 >[!TAB A/B 테스트 사용 사례: 준비]
 
 A/B 테스트를 구성하고 사용 사례 **을(를) 준비하는 방법은 Campaign v8 설명서**&#x200B;를 참조하세요.
 
-* [A/B 테스트 구성](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/configuring-a-b-testing){target="_blank"}: A/B 테스트를 구성합니다.
-* [이 사용 사례 정보](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-use-case){target="_blank"}: 타깃팅 워크플로우를 통해 두 개의 이메일 게재 콘텐츠를 비교합니다.
-* [타깃팅 워크플로우를 만듭니다](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-targeting-workflow){target="_blank"}: 사용 사례의 1단계.
-* [모집단 샘플을 구성](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-population-samples){target="_blank"}: 사용 사례 2단계.
-* [게재 템플릿 만들기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-delivery-templates){target="_blank"}: 사용 사례 3단계.
+* [A/B 테스트 구성](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/a-b-testing/configuring-a-b-testing){target="_blank"}: A/B 테스트를 구성합니다.
+* [이 사용 사례 정보](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-use-case){target="_blank"}: 타깃팅 워크플로우를 통해 두 개의 이메일 게재 콘텐츠를 비교합니다.
+* [타깃팅 워크플로우를 만듭니다](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-targeting-workflow){target="_blank"}: 사용 사례의 1단계.
+* [모집단 샘플을 구성](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-population-samples){target="_blank"}: 사용 사례 2단계.
+* [게재 템플릿 만들기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-delivery-templates){target="_blank"}: 사용 사례 3단계.
 
 
 >[!TAB A/B 테스트 사용 사례: 전송 및 결과]
 
 다음 페이지를 참조하여 Campaign v8 설명서에서 사용 사례 **을(를) 완료하십시오**.
 
-* [게재 구성](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-configuring-deliveries){target="_blank"}: 사용 사례 4단계.
-* [스크립트를 만듭니다](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-script){target="_blank"}: 사용 사례의 5단계입니다.
-* [최종 게재를 정의](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-final-delivery){target="_blank"}: 사용 사례 6단계.
-* [워크플로우 시작](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-start-workflow){target="_blank"}: 사용 사례의 7단계.
-* [결과 분석](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-analyzing){target="_blank"}: 사용 사례 8단계.
+* [게재 구성](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-configuring-deliveries){target="_blank"}: 사용 사례 4단계.
+* [스크립트를 만듭니다](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-script){target="_blank"}: 사용 사례의 5단계입니다.
+* [최종 게재를 정의](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-final-delivery){target="_blank"}: 사용 사례 6단계.
+* [워크플로우 시작](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-start-workflow){target="_blank"}: 사용 사례의 7단계.
+* [결과 분석](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-analyzing){target="_blank"}: 사용 사례 8단계.
 
 
 >[!ENDTABS]

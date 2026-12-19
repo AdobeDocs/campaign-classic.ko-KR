@@ -122,7 +122,7 @@ ht-degree: 3%
 
 ## 서비스 구독 {#subscribing-to-a-service}
 
-대부분의 경우 수신자는 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}에 설명된 대로 전용 랜딩 페이지를 통해 뉴스레터를 구독합니다. 단, 필터링된 수신자의 프로필은 서비스(뉴스레터 또는 바이럴 서비스)에 수동으로 가입할 수 있습니다. 방법은 다음과 같습니다.
+대부분의 경우 수신자는 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}에 설명된 대로 전용 랜딩 페이지를 통해 뉴스레터를 구독합니다. 단, 필터링된 수신자의 프로필은 서비스(뉴스레터 또는 바이럴 서비스)에 수동으로 가입할 수 있습니다. 방법은 다음과 같습니다.
 
 1. 구독할 수신자를 선택하고 마우스 오른쪽 단추를 클릭합니다.
 1. **[!UICONTROL Actions > Subscribe selection to a service]**&#x200B;을(를) 선택합니다.
@@ -152,4 +152,4 @@ ht-degree: 3%
 
 >[!NOTE]
 >
->정보 서비스 만들기 및 구성에 대한 자세한 내용은 [이 페이지](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}를 참조하세요.
+>정보 서비스 만들기 및 구성에 대한 자세한 내용은 [이 페이지](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}를 참조하세요.

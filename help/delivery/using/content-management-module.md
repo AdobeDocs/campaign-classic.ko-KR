@@ -39,31 +39,31 @@ ht-degree: 1%
 
 >[!TAB 콘텐츠 관리 설명서]
 
-콘텐츠 관리 모듈에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target=_blank}를 참조하세요.
+콘텐츠 관리 모듈에 대한 자세한 내용은 [Campaign v8 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/content-management/about-content-management){target=_blank}를 참조하세요.
 
 
-[![이미지](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"}
+[![이미지](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"}
 
 
 >[!TAB 콘텐츠 디자인]
 
 **콘텐츠를 디자인하는 방법은 Campaign v8 설명서**&#x200B;를 참조하세요.
 
-* [콘텐츠 관리자 리소스 및 원칙](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/content-manager-resources-and-principles){target="_blank"}: 모듈의 리소스 및 원칙입니다.
-* [Campaign에서 데이터 스키마를 사용](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/data-schemas){target="_blank"}: 콘텐츠의 데이터 스키마를 만듭니다.
-* [입력 양식](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/input-forms){target="_blank"}: 콘텐츠를 입력하는 데 사용되는 입력 양식을 만듭니다.
-* [서식](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting){target="_blank"}: JavaScript 서식 파일 및 XSL 스타일시트를 사용하여 콘텐츠 서식을 지정합니다.
-* [콘텐츠 보강](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/enriching-content){target="_blank"}: 쿼리 및 연결된 테이블을 사용하여 콘텐츠를 보강합니다.
+* [콘텐츠 관리자 리소스 및 원칙](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/content-management/content-manager-resources-and-principles){target="_blank"}: 모듈의 리소스 및 원칙입니다.
+* [Campaign에서 데이터 스키마를 사용](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/content-management/data-schemas){target="_blank"}: 콘텐츠의 데이터 스키마를 만듭니다.
+* [입력 양식](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/content-management/input-forms){target="_blank"}: 콘텐츠를 입력하는 데 사용되는 입력 양식을 만듭니다.
+* [서식](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/content-management/formatting){target="_blank"}: JavaScript 서식 파일 및 XSL 스타일시트를 사용하여 콘텐츠 서식을 지정합니다.
+* [콘텐츠 보강](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/content-management/enriching-content){target="_blank"}: 쿼리 및 연결된 테이블을 사용하여 콘텐츠를 보강합니다.
 
 
 >[!TAB 콘텐츠 게시]
 
 Campaign v8 설명서&#x200B;**에서 콘텐츠**&#x200B;을(를) 게시하고 사용하는 방법을 알아봅니다.
 
-* [게시 템플릿](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/publication-templates){target="_blank"}: 게시 템플릿을 만듭니다.
-* [콘텐츠 템플릿 사용](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template){target="_blank"}: 콘텐츠 템플릿에서 게재를 만듭니다.
-* [사용 사례: 콘텐츠 관리 만들기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/use-case-creating-content-management){target="_blank"}: 콘텐츠 분석에서 게재에 이르기까지 콘텐츠 관리를 만듭니다.
-* [워크플로우를 통해 자동화](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/automating-via-workflows){target="_blank"}: 워크플로우를 통해 콘텐츠 만들기, 편집 및 게시를 자동화합니다.
+* [게시 템플릿](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/content-management/publication-templates){target="_blank"}: 게시 템플릿을 만듭니다.
+* [콘텐츠 템플릿 사용](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/content-management/using-a-content-template){target="_blank"}: 콘텐츠 템플릿에서 게재를 만듭니다.
+* [사용 사례: 콘텐츠 관리 만들기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/content-management/use-case-creating-content-management){target="_blank"}: 콘텐츠 분석에서 게재에 이르기까지 콘텐츠 관리를 만듭니다.
+* [워크플로우를 통해 자동화](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/content-management/automating-via-workflows){target="_blank"}: 워크플로우를 통해 콘텐츠 만들기, 편집 및 게시를 자동화합니다.
 
 
 >[!ENDTABS]
